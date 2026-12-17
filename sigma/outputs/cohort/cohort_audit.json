@@ -1,0 +1,540 @@
+{
+  "atlas": "cc200",
+  "strategy": "filt_global",
+  "cohort_source": "load_roiseries + QC (FD<0.2, >=16 frames)",
+  "per_site": {
+    "CALTECH": {
+      "nASD": 19,
+      "nTD": 18,
+      "total": 37,
+      "mean_fd": 0.07,
+      "in_stouffer": true
+    },
+    "CMU": {
+      "nASD": 3,
+      "nTD": 2,
+      "total": 5,
+      "mean_fd": 0.159,
+      "in_stouffer": false
+    },
+    "KKI": {
+      "nASD": 12,
+      "nTD": 27,
+      "total": 39,
+      "mean_fd": 0.101,
+      "in_stouffer": true
+    },
+    "LEUVEN_1": {
+      "nASD": 14,
+      "nTD": 15,
+      "total": 29,
+      "mean_fd": 0.079,
+      "in_stouffer": true
+    },
+    "LEUVEN_2": {
+      "nASD": 13,
+      "nTD": 19,
+      "total": 32,
+      "mean_fd": 0.092,
+      "in_stouffer": true
+    },
+    "MAX_MUN": {
+      "nASD": 18,
+      "nTD": 24,
+      "total": 42,
+      "mean_fd": 0.079,
+      "in_stouffer": true
+    },
+    "NYU": {
+      "nASD": 73,
+      "nTD": 98,
+      "total": 171,
+      "mean_fd": 0.064,
+      "in_stouffer": true
+    },
+    "OHSU": {
+      "nASD": 12,
+      "nTD": 11,
+      "total": 23,
+      "mean_fd": 0.076,
+      "in_stouffer": true
+    },
+    "OLIN": {
+      "nASD": 14,
+      "nTD": 11,
+      "total": 25,
+      "mean_fd": 0.109,
+      "in_stouffer": true
+    },
+    "PITT": {
+      "nASD": 22,
+      "nTD": 23,
+      "total": 45,
+      "mean_fd": 0.112,
+      "in_stouffer": true
+    },
+    "SBL": {
+      "nASD": 14,
+      "nTD": 12,
+      "total": 26,
+      "mean_fd": 0.139,
+      "in_stouffer": true
+    },
+    "SDSU": {
+      "nASD": 12,
+      "nTD": 21,
+      "total": 33,
+      "mean_fd": 0.063,
+      "in_stouffer": true
+    },
+    "STANFORD": {
+      "nASD": 17,
+      "nTD": 19,
+      "total": 36,
+      "mean_fd": 0.088,
+      "in_stouffer": true
+    },
+    "TRINITY": {
+      "nASD": 21,
+      "nTD": 23,
+      "total": 44,
+      "mean_fd": 0.083,
+      "in_stouffer": true
+    },
+    "UCLA_1": {
+      "nASD": 28,
+      "nTD": 27,
+      "total": 55,
+      "mean_fd": 0.073,
+      "in_stouffer": true
+    },
+    "UCLA_2": {
+      "nASD": 8,
+      "nTD": 12,
+      "total": 20,
+      "mean_fd": 0.094,
+      "in_stouffer": true
+    },
+    "UM_1": {
+      "nASD": 36,
+      "nTD": 46,
+      "total": 82,
+      "mean_fd": 0.074,
+      "in_stouffer": true
+    },
+    "UM_2": {
+      "nASD": 12,
+      "nTD": 19,
+      "total": 31,
+      "mean_fd": 0.065,
+      "in_stouffer": true
+    },
+    "USM": {
+      "nASD": 38,
+      "nTD": 23,
+      "total": 61,
+      "mean_fd": 0.097,
+      "in_stouffer": true
+    },
+    "YALE": {
+      "nASD": 22,
+      "nTD": 26,
+      "total": 48,
+      "mean_fd": 0.086,
+      "in_stouffer": true
+    }
+  },
+  "totals": {
+    "nASD": 408,
+    "nTD": 476,
+    "total": 884,
+    "n_sites": 20,
+    "mean_fd": 0.082,
+    "n_sites_in_stouffer": 19
+  },
+  "tcc_table1_row_sum": {
+    "nASD": 448,
+    "nTD": 525,
+    "total": 973
+  },
+  "tcc_table1_total_text": {
+    "nASD": 408,
+    "nTD": 476,
+    "total": 884
+  },
+  "pre_qc": {
+    "note": "arquivos .1D casando fen\u00f3tipo antes do filtro FD/frames",
+    "total": 1035,
+    "nASD": 505,
+    "nTD": 530
+  },
+  "discrepancies": [
+    {
+      "type": "site_ausente_na_coorte_real",
+      "site": "GU",
+      "detail": "GU est\u00e1 na Tabela 1 mas N\u00c3O existe no fen\u00f3tipo ABIDE-I carregado"
+    },
+    {
+      "type": "site_faltando_na_tabela",
+      "site": "UM_2",
+      "detail": "UM_2 est\u00e1 na coorte real mas N\u00c3O na Tabela 1"
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "CALTECH",
+      "field": "nTD",
+      "tcc": 19,
+      "real": 18
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "CALTECH",
+      "field": "total",
+      "tcc": 38,
+      "real": 37
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "CMU",
+      "field": "nASD",
+      "tcc": 2,
+      "real": 3
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "CMU",
+      "field": "nTD",
+      "tcc": 13,
+      "real": 2
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "CMU",
+      "field": "total",
+      "tcc": 15,
+      "real": 5
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "KKI",
+      "field": "nASD",
+      "tcc": 20,
+      "real": 12
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "KKI",
+      "field": "nTD",
+      "tcc": 28,
+      "real": 27
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "KKI",
+      "field": "total",
+      "tcc": 48,
+      "real": 39
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "LEUVEN_1",
+      "field": "nTD",
+      "tcc": 34,
+      "real": 15
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "LEUVEN_1",
+      "field": "total",
+      "tcc": 48,
+      "real": 29
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "LEUVEN_2",
+      "field": "nASD",
+      "tcc": 15,
+      "real": 13
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "LEUVEN_2",
+      "field": "nTD",
+      "tcc": 27,
+      "real": 19
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "LEUVEN_2",
+      "field": "total",
+      "tcc": 42,
+      "real": 32
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "MAX_MUN",
+      "field": "nASD",
+      "tcc": 14,
+      "real": 18
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "MAX_MUN",
+      "field": "nTD",
+      "tcc": 33,
+      "real": 24
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "MAX_MUN",
+      "field": "total",
+      "tcc": 47,
+      "real": 42
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "OHSU",
+      "field": "nASD",
+      "tcc": 13,
+      "real": 12
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "OHSU",
+      "field": "nTD",
+      "tcc": 15,
+      "real": 11
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "OHSU",
+      "field": "total",
+      "tcc": 28,
+      "real": 23
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "OLIN",
+      "field": "nASD",
+      "tcc": 16,
+      "real": 14
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "OLIN",
+      "field": "nTD",
+      "tcc": 13,
+      "real": 11
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "OLIN",
+      "field": "total",
+      "tcc": 29,
+      "real": 25
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "PITT",
+      "field": "nASD",
+      "tcc": 27,
+      "real": 22
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "PITT",
+      "field": "nTD",
+      "tcc": 27,
+      "real": 23
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "PITT",
+      "field": "total",
+      "tcc": 54,
+      "real": 45
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "SBL",
+      "field": "nASD",
+      "tcc": 15,
+      "real": 14
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "SBL",
+      "field": "nTD",
+      "tcc": 15,
+      "real": 12
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "SBL",
+      "field": "total",
+      "tcc": 30,
+      "real": 26
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "SDSU",
+      "field": "nASD",
+      "tcc": 14,
+      "real": 12
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "SDSU",
+      "field": "nTD",
+      "tcc": 22,
+      "real": 21
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "SDSU",
+      "field": "total",
+      "tcc": 36,
+      "real": 33
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "STANFORD",
+      "field": "nASD",
+      "tcc": 20,
+      "real": 17
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "STANFORD",
+      "field": "nTD",
+      "tcc": 20,
+      "real": 19
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "STANFORD",
+      "field": "total",
+      "tcc": 40,
+      "real": 36
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "TRINITY",
+      "field": "nASD",
+      "tcc": 19,
+      "real": 21
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "TRINITY",
+      "field": "nTD",
+      "tcc": 25,
+      "real": 23
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UCLA_1",
+      "field": "nTD",
+      "tcc": 33,
+      "real": 27
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UCLA_1",
+      "field": "total",
+      "tcc": 61,
+      "real": 55
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UCLA_2",
+      "field": "nASD",
+      "tcc": 2,
+      "real": 8
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UCLA_2",
+      "field": "nTD",
+      "tcc": 16,
+      "real": 12
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UCLA_2",
+      "field": "total",
+      "tcc": 18,
+      "real": 20
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UM_1",
+      "field": "nASD",
+      "tcc": 53,
+      "real": 36
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UM_1",
+      "field": "nTD",
+      "tcc": 43,
+      "real": 46
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "UM_1",
+      "field": "total",
+      "tcc": 96,
+      "real": 82
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "USM",
+      "field": "nASD",
+      "tcc": 43,
+      "real": 38
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "USM",
+      "field": "nTD",
+      "tcc": 0,
+      "real": 23
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "USM",
+      "field": "total",
+      "tcc": 43,
+      "real": 61
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "YALE",
+      "field": "nASD",
+      "tcc": 28,
+      "real": 22
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "YALE",
+      "field": "nTD",
+      "tcc": 28,
+      "real": 26
+    },
+    {
+      "type": "contagem_divergente",
+      "site": "YALE",
+      "field": "total",
+      "tcc": 56,
+      "real": 48
+    }
+  ],
+  "notes": [
+    "Coorte AUTORITATIVA = a que o pipeline carrega (load_roiseries + QC mean FD<0.2, >=16 frames): 884 sujeitos (408 ASD, 476 TD), 20 sites. Confirmada pelo baseline M0=0.724 reproduzir.",
+    "O site 'GU' (Georgetown) N\u00c3O existe no fen\u00f3tipo ABIDE-I (\u00e9 um site do ABIDE-II). O 20o site real \u00e9 'UM_2'. A Tabela 1 do TCC trocou UM_2 por GU.",
+    "A soma das LINHAS da Tabela 1 do TCC = 448 ASD + 525 TD = 973, que N\u00c3O bate nem com a linha Total do pr\u00f3prio TCC (884) nem com a coorte real (884) nem com o pr\u00e9-QC (1035). As contagens por linha da Tabela 1 est\u00e3o desatualizadas/erradas; a linha Total (884) est\u00e1 certa.",
+    "USM tem TD na coorte real (nTD=23), n\u00e3o 0 como na Tabela 1 \u2192 Welch t por site \u00e9 bem definido em USM.",
+    "CMU tem apenas 3 ASD / 2 TD \u2192 nt<3 \u2192 \u00e9 EXCLU\u00cdDO do Stouffer (_stouffer_Z pula na<3 ou nt<3). Logo o Stouffer combina K=19 sites, n\u00e3o 20. O LOSO continua com 20 folds (CMU \u00e9 fold de teste v\u00e1lido, mas n\u00e3o contribui como site de treino no Stouffer)."
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "seed": 42,
+  "epochs": 80,
+  "probe_n": 300,
+  "cells": {
+    "A": {
+      "config": "A",
+      "omp_threads": "default",
+      "deterministic_algorithms": "on (warn-only, shipped)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.643 train(max)=0.822",
+          "[worker A] N=300 gates=(11940000,) gate_digest=486ae951644c0d20 contrast_digest=6fea7cd7b4111e98 (377s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.643 train(max)=0.822",
+          "[worker A] N=300 gates=(11940000,) gate_digest=486ae951644c0d20 contrast_digest=6fea7cd7b4111e98 (373s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 300,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "486ae951644c0d2057c434c8bad0ed524a789c4e81dcf2aef893cdfa04796b18",
+      "gate_digest_run2": "486ae951644c0d2057c434c8bad0ed524a789c4e81dcf2aef893cdfa04796b18",
+      "contrast_digest_run1": "6fea7cd7b4111e9852fc81f06f1df3b072ce576d8ebe749538732748f4f30dff",
+      "contrast_digest_run2": "6fea7cd7b4111e9852fc81f06f1df3b072ce576d8ebe749538732748f4f30dff"
+    },
+    "B": {
+      "config": "B",
+      "omp_threads": "default",
+      "deterministic_algorithms": "on (strict)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker B] N=300 gates=(11940000,) gate_digest=3f69182084543f86 contrast_digest=2d4efcbc6e29de6e (1167s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker B] N=300 gates=(11940000,) gate_digest=3f69182084543f86 contrast_digest=2d4efcbc6e29de6e (1186s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 300,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "3f69182084543f86b191846478c2123b843170f849b260efaacc2912715ef406",
+      "gate_digest_run2": "3f69182084543f86b191846478c2123b843170f849b260efaacc2912715ef406",
+      "contrast_digest_run1": "2d4efcbc6e29de6ee471b87b1e362fbd54d6e096c2d7ea4ecdd574cb37f71a1e",
+      "contrast_digest_run2": "2d4efcbc6e29de6ee471b87b1e362fbd54d6e096c2d7ea4ecdd574cb37f71a1e"
+    },
+    "C": {
+      "config": "C",
+      "omp_threads": "1",
+      "deterministic_algorithms": "on (warn-only, shipped)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker C] N=300 gates=(11940000,) gate_digest=3f69182084543f86 contrast_digest=2d4efcbc6e29de6e (1172s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker C] N=300 gates=(11940000,) gate_digest=3f69182084543f86 contrast_digest=2d4efcbc6e29de6e (1184s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 300,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "3f69182084543f86b191846478c2123b843170f849b260efaacc2912715ef406",
+      "gate_digest_run2": "3f69182084543f86b191846478c2123b843170f849b260efaacc2912715ef406",
+      "contrast_digest_run1": "2d4efcbc6e29de6ee471b87b1e362fbd54d6e096c2d7ea4ecdd574cb37f71a1e",
+      "contrast_digest_run2": "2d4efcbc6e29de6ee471b87b1e362fbd54d6e096c2d7ea4ecdd574cb37f71a1e"
+    },
+    "D": {
+      "config": "D",
+      "omp_threads": "1",
+      "deterministic_algorithms": "on (strict)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker D] N=300 gates=(11940000,) gate_digest=3f69182084543f86 contrast_digest=2d4efcbc6e29de6e (1169s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker D] N=300 gates=(11940000,) gate_digest=3f69182084543f86 contrast_digest=2d4efcbc6e29de6e (1197s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 300,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "3f69182084543f86b191846478c2123b843170f849b260efaacc2912715ef406",
+      "gate_digest_run2": "3f69182084543f86b191846478c2123b843170f849b260efaacc2912715ef406",
+      "contrast_digest_run1": "2d4efcbc6e29de6ee471b87b1e362fbd54d6e096c2d7ea4ecdd574cb37f71a1e",
+      "contrast_digest_run2": "2d4efcbc6e29de6ee471b87b1e362fbd54d6e096c2d7ea4ecdd574cb37f71a1e"
+    }
+  }
+}

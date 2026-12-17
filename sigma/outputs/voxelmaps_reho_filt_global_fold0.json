@@ -1,0 +1,20 @@
+{
+  "tag": "voxelmaps_reho_filt_global",
+  "derivative": "reho",
+  "strategy": "filt_global",
+  "within_z": false,
+  "n_subjects": 884,
+  "n_vox": 40499,
+  "n_folds": 1,
+  "auc_mean": 0.4941520467836258,
+  "auc_std": 0.0,
+  "auc_baseline_fc_cc200_linear": 0.724,
+  "per_fold": [
+    {
+      "site": "CALTECH",
+      "auc": 0.4941520467836258,
+      "C": 0.1,
+      "n_te": 37
+    }
+  ]
+}

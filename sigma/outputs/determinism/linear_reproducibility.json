@@ -1,0 +1,8 @@
+{
+  "pipeline": "linear_stouffer_perm",
+  "n_perm": 5000,
+  "sha256_run1": "aae25cf2114456c630b3c7757db62acf092711bb1503b7b1ec02c883d86ffcb1",
+  "sha256_run2": "aae25cf2114456c630b3c7757db62acf092711bb1503b7b1ec02c883d86ffcb1",
+  "bitwise_identical": true,
+  "verdict": "Deterministic (CPU): Yes"
+}

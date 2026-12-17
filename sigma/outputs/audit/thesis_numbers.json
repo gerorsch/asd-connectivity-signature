@@ -1,0 +1,1325 @@
+{
+  "4.1.cohort.n_total": {
+    "value": 884,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "participants",
+    "status": "OK"
+  },
+  "4.1.cohort.n_asd": {
+    "value": 408,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "participants",
+    "status": "OK"
+  },
+  "4.1.cohort.n_td": {
+    "value": 476,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "participants",
+    "status": "OK"
+  },
+  "4.1.cohort.n_sites": {
+    "value": 20,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "sites",
+    "status": "OK"
+  },
+  "4.1.cohort.K_stouffer": {
+    "value": 19,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "sites",
+    "status": "OK"
+  },
+  "4.1.cohort.fd_mean": {
+    "value": 0.082352,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.n_preqc": {
+    "value": 1035,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "participants",
+    "status": "OK"
+  },
+  "4.1.cohort.qc_fd_thresh": {
+    "value": 0.2,
+    "source_script": "sigma/config.py",
+    "source_artifact": "",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.qc_min_frames": {
+    "value": 16,
+    "source_script": "sigma/experiments/roiseries.py",
+    "source_artifact": "",
+    "unit": "frames",
+    "status": "OK"
+  },
+  "4.1.cohort.fd_asd": {
+    "value": 0.089425,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.fd_td": {
+    "value": 0.07629,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.fd_delta": {
+    "value": 0.013135,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.fd_welch_t": {
+    "value": 4.493304,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.fd_welch_p": {
+    "value": 8e-06,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.min_pergroup_min": {
+    "value": 2,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.min_pergroup_median": {
+    "value": 15.5,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.min_pergroup_max": {
+    "value": 73,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.n_sites_lt10": {
+    "value": 2,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "sites",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CALTECH.nASD": {
+    "value": 19,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CALTECH.nTD": {
+    "value": 18,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CALTECH.total": {
+    "value": 37,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CALTECH.fd": {
+    "value": 0.07,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CMU.nASD": {
+    "value": 3,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CMU.nTD": {
+    "value": 2,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CMU.total": {
+    "value": 5,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.CMU.fd": {
+    "value": 0.159,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.KKI.nASD": {
+    "value": 12,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.KKI.nTD": {
+    "value": 27,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.KKI.total": {
+    "value": 39,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.KKI.fd": {
+    "value": 0.101,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN1.nASD": {
+    "value": 14,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN1.nTD": {
+    "value": 15,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN1.total": {
+    "value": 29,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN1.fd": {
+    "value": 0.079,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN2.nASD": {
+    "value": 13,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN2.nTD": {
+    "value": 19,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN2.total": {
+    "value": 32,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.LEUVEN2.fd": {
+    "value": 0.092,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.MAXMUN.nASD": {
+    "value": 18,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.MAXMUN.nTD": {
+    "value": 24,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.MAXMUN.total": {
+    "value": 42,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.MAXMUN.fd": {
+    "value": 0.079,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.NYU.nASD": {
+    "value": 73,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.NYU.nTD": {
+    "value": 98,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.NYU.total": {
+    "value": 171,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.NYU.fd": {
+    "value": 0.064,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OHSU.nASD": {
+    "value": 12,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OHSU.nTD": {
+    "value": 11,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OHSU.total": {
+    "value": 23,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OHSU.fd": {
+    "value": 0.076,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OLIN.nASD": {
+    "value": 14,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OLIN.nTD": {
+    "value": 11,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OLIN.total": {
+    "value": 25,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.OLIN.fd": {
+    "value": 0.109,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.PITT.nASD": {
+    "value": 22,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.PITT.nTD": {
+    "value": 23,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.PITT.total": {
+    "value": 45,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.PITT.fd": {
+    "value": 0.112,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SBL.nASD": {
+    "value": 14,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SBL.nTD": {
+    "value": 12,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SBL.total": {
+    "value": 26,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SBL.fd": {
+    "value": 0.139,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SDSU.nASD": {
+    "value": 12,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SDSU.nTD": {
+    "value": 21,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SDSU.total": {
+    "value": 33,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.SDSU.fd": {
+    "value": 0.063,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.STANFORD.nASD": {
+    "value": 17,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.STANFORD.nTD": {
+    "value": 19,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.STANFORD.total": {
+    "value": 36,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.STANFORD.fd": {
+    "value": 0.088,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.TRINITY.nASD": {
+    "value": 21,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.TRINITY.nTD": {
+    "value": 23,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.TRINITY.total": {
+    "value": 44,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.TRINITY.fd": {
+    "value": 0.083,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA1.nASD": {
+    "value": 28,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA1.nTD": {
+    "value": 27,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA1.total": {
+    "value": 55,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA1.fd": {
+    "value": 0.073,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA2.nASD": {
+    "value": 8,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA2.nTD": {
+    "value": 12,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA2.total": {
+    "value": 20,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UCLA2.fd": {
+    "value": 0.094,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM1.nASD": {
+    "value": 36,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM1.nTD": {
+    "value": 46,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM1.total": {
+    "value": 82,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM1.fd": {
+    "value": 0.074,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM2.nASD": {
+    "value": 12,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM2.nTD": {
+    "value": 19,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM2.total": {
+    "value": 31,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.UM2.fd": {
+    "value": 0.065,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.USM.nASD": {
+    "value": 38,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.USM.nTD": {
+    "value": 23,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.USM.total": {
+    "value": 61,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.USM.fd": {
+    "value": 0.097,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.cohort.site.YALE.nASD": {
+    "value": 22,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.YALE.nTD": {
+    "value": 26,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.YALE.total": {
+    "value": 48,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.1.cohort.site.YALE.fd": {
+    "value": 0.086,
+    "source_script": "sigma/experiments/cohort_audit.py",
+    "source_artifact": "sigma/outputs/cohort/cohort_audit.json",
+    "unit": "mm",
+    "status": "OK"
+  },
+  "4.1.clf.baseline_auc_pooled": {
+    "value": 0.724,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.1.clf.baseline_auc_meanfold": {
+    "value": 0.7087,
+    "source_script": "run_sevenpair_v2.py",
+    "source_artifact": "results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.2.primary.n_edges": {
+    "value": 19900,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "edges",
+    "status": "OK"
+  },
+  "4.2.primary.n_pairs": {
+    "value": 36,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.2.primary.n_perm": {
+    "value": 5000,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.p_floor": {
+    "value": 0.0002,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.n_sig_global": {
+    "value": 8,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.2.primary.n_sig_motion": {
+    "value": 7,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "dmn_linear_confirm_..._motionrm.json",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SubcortSubcort": {
+    "value": -1.741,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.SubcortSubcort": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.SubcortSubcort": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SubcortSomato": {
+    "value": 2.28,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.SubcortSomato": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.SubcortSomato": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SubcortCEN": {
+    "value": -1.291,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.SubcortCEN": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.SubcortCEN": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SomatoSomato": {
+    "value": -2.348,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.SomatoSomato": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.SomatoSomato": {
+    "value": 0.0018,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SalSal": {
+    "value": -1.059,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.SalSal": {
+    "value": 0.0225,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.SalSal": {
+    "value": 0.0267,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SalCEN": {
+    "value": -0.717,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.SalCEN": {
+    "value": 0.0225,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.SalCEN": {
+    "value": 0.0156,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.DMNDMN": {
+    "value": -0.919,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.2.primary.q_baseline.DMNDMN": {
+    "value": 0.0043,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.q_motion.DMNDMN": {
+    "value": 0.0043,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._motionrm.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.2.primary.Z_baseline.SalDMN_excluded": {
+    "value": 0.783,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "sigma/outputs/dmn_linear_confirm_cc200_filt_global.json",
+    "unit": "Z",
+    "status": "OK"
+  },
+  "4.3.robust.weighted_n_sig": {
+    "value": 10,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._weighted.json",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.3.robust.minsite_N": {
+    "value": 859,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._minsite10.json",
+    "unit": "participants",
+    "status": "OK"
+  },
+  "4.3.robust.minsite_n_sig": {
+    "value": 8,
+    "source_script": "sigma/experiments/run_dmn_linear_confirm.py",
+    "source_artifact": "..._minsite10.json",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.SubcortSubcort": {
+    "value": -0.013172,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.SubcortSomato": {
+    "value": 0.009887,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.SubcortCEN": {
+    "value": -0.026444,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.SomatoSomato": {
+    "value": 0.011767,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.SalSal": {
+    "value": -0.000373,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.SalCEN": {
+    "value": 0.116961,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.3.motion.r_fd.DMNDMN": {
+    "value": -0.052792,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.4.gnn.n_seeds": {
+    "value": 20,
+    "source_script": "sigma/experiments/confirm_structure.py",
+    "source_artifact": "sigma/outputs/confirm_structure_cc200_filt_global.json",
+    "unit": "seeds",
+    "status": "OK"
+  },
+  "4.4.gnn.split_half_r_fixed": {
+    "value": 0.671683,
+    "source_script": "sigma/experiments/confirm_structure.py",
+    "source_artifact": "sigma/outputs/confirm_structure_cc200_filt_global.json",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.4.gnn.split_half_median": {
+    "value": 0.689674,
+    "source_script": "sigma/experiments/confirm_structure.py",
+    "source_artifact": "sigma/outputs/confirm_structure_cc200_filt_global.json",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.4.gnn.split_half_ci_lo": {
+    "value": -0.018475,
+    "source_script": "sigma/experiments/confirm_structure.py",
+    "source_artifact": "sigma/outputs/confirm_structure_cc200_filt_global.json",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.4.gnn.split_half_ci_hi": {
+    "value": 0.92062,
+    "source_script": "sigma/experiments/confirm_structure.py",
+    "source_artifact": "sigma/outputs/confirm_structure_cc200_filt_global.json",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.4.gnn.n_sig_gnn": {
+    "value": 24,
+    "source_script": "sigma/experiments/confirm_structure.py",
+    "source_artifact": "sigma/outputs/confirm_structure_cc200_filt_global.json",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.4.gnn.r_with_linear": {
+    "value": 0.227497,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute (fig_D hardcoded)",
+    "unit": "r",
+    "status": "OK"
+  },
+  "4.4.gnn.sign_concordance": {
+    "value": 0.638889,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute (fig_D hardcoded)",
+    "unit": "fraction",
+    "status": "OK"
+  },
+  "4.4.gnn.sign_concordance_count": {
+    "value": 23,
+    "source_script": "build_numbers_registry.py",
+    "source_artifact": "recompute",
+    "unit": "pairs",
+    "status": "OK"
+  },
+  "4.5.clf.M0-fix.auc_pooled": {
+    "value": 0.724,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M0-fix.auc_meanfold": {
+    "value": 0.7087,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M0-fix.auc_std": {
+    "value": 0.1042,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M0-fix.bal_acc": {
+    "value": 0.6661,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M0-cv.auc_pooled": {
+    "value": 0.7245,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M0-cv.auc_meanfold": {
+    "value": 0.7226,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M0-cv.auc_std": {
+    "value": 0.1058,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M0-cv.bal_acc": {
+    "value": 0.6619,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M1-fix.auc_pooled": {
+    "value": 0.6294,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M1-fix.auc_meanfold": {
+    "value": 0.6289,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M1-fix.auc_std": {
+    "value": 0.0952,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M1-fix.bal_acc": {
+    "value": 0.5849,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M1-cv.auc_pooled": {
+    "value": 0.6251,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M1-cv.auc_meanfold": {
+    "value": 0.6293,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M1-cv.auc_std": {
+    "value": 0.0944,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M1-cv.bal_acc": {
+    "value": 0.5784,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M2-cv.auc_pooled": {
+    "value": 0.6356,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M2-cv.auc_meanfold": {
+    "value": 0.6396,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M2-cv.auc_std": {
+    "value": 0.0883,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M2-cv.bal_acc": {
+    "value": 0.6084,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M3a-cv.auc_pooled": {
+    "value": 0.5866,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M3a-cv.auc_meanfold": {
+    "value": 0.6124,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M3a-cv.auc_std": {
+    "value": 0.0906,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M3a-cv.bal_acc": {
+    "value": 0.5558,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M3b-cv.auc_pooled": {
+    "value": 0.6221,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M3b-cv.auc_meanfold": {
+    "value": 0.628,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M3b-cv.auc_std": {
+    "value": 0.0932,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.M3b-cv.bal_acc": {
+    "value": 0.5735,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M1fix_vs_M0fix.delong_p": {
+    "value": 3e-06,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M1fix_vs_M0fix.nb_p": {
+    "value": 0.054855,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M1cv_vs_M0cv.nb_p": {
+    "value": 0.027159,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.null_cv_median": {
+    "value": 0.5726,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.null_cv_p95": {
+    "value": 0.6169,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "AUC",
+    "status": "OK"
+  },
+  "4.5.clf.null_n_draws": {
+    "value": 200,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "4.5.clf.M3a_salience_dmn": {
+    "value": 12,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "folds",
+    "status": "OK"
+  },
+  "4.5.clf.M3b_salience_dmn": {
+    "value": 0,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "folds",
+    "status": "OK"
+  },
+  "4.5.clf.M3b_mean_overlap": {
+    "value": 6.95,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "/7",
+    "status": "OK"
+  },
+  "4.5.clf.M3b_full_recovery": {
+    "value": 19,
+    "source_script": "sigma/experiments/run_sevenpair_v2.py",
+    "source_artifact": "sigma/outputs/sevenpair/results_v2.json",
+    "unit": "folds",
+    "status": "OK"
+  },
+  "det.epochs": {
+    "value": 80,
+    "source_script": "sigma/experiments/determinism_check.py",
+    "source_artifact": "sigma/outputs/determinism/determinism_matrix.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "det.n_configs_identical": {
+    "value": 4,
+    "source_script": "sigma/experiments/determinism_check.py",
+    "source_artifact": "sigma/outputs/determinism/determinism_matrix.json",
+    "unit": "configs",
+    "status": "OK"
+  },
+  "det.max_abs_diff": {
+    "value": 0.0,
+    "source_script": "sigma/experiments/determinism_check.py",
+    "source_artifact": "sigma/outputs/determinism/determinism_matrix.json",
+    "unit": "",
+    "status": "OK"
+  },
+  "det.strict_no_exception": {
+    "value": true,
+    "source_script": "sigma/experiments/determinism_check.py",
+    "source_artifact": "sigma/outputs/determinism/determinism_matrix.json",
+    "unit": "",
+    "status": "OK"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "model": "braingnn_dyn",
+  "atlas": "cc200",
+  "strategy": "filt_global",
+  "W": 20,
+  "frac": 0.25,
+  "k": 20,
+  "learn_edges": false,
+  "reg": {
+    "dim": 32,
+    "dropout": 0.5,
+    "weight_decay": 0.005,
+    "edge_dropout": 0.0,
+    "input_dropout": 0.0
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "pooled_auc": 0.5549977343878728,
+      "mean_fold_auc": 0.6141972369287052,
+      "acc": 0.5305429864253394
+    },
+    {
+      "seed": 1337,
+      "pooled_auc": 0.5944708765859285,
+      "mean_fold_auc": 0.63537167043042,
+      "acc": 0.5690045248868778
+    },
+    {
+      "seed": 2025,
+      "pooled_auc": 0.6243022944471905,
+      "mean_fold_auc": 0.6312506875554356,
+      "acc": 0.5984162895927602
+    },
+    {
+      "seed": 7,
+      "pooled_auc": 0.5783953287197232,
+      "mean_fold_auc": 0.6113555409585099,
+      "acc": 0.5565610859728507
+    },
+    {
+      "seed": 99,
+      "pooled_auc": 0.618486365134289,
+      "mean_fold_auc": 0.6675899498204924,
+      "acc": 0.582579185520362
+    }
+  ],
+  "mean_fold_auc_mean": 0.6319530171387127,
+  "mean_fold_auc_std": 0.020108183329173523,
+  "pooled_auc_mean": 0.5941305198550009,
+  "pooled_auc_std": 0.0256227639512009,
+  "acc_mean": 0.567420814479638,
+  "acc_std": 0.023112385138682592
+}

@@ -1,0 +1,21 @@
+% Auto-gerado por sigma.experiments.run_sevenpair_v2 — NAO editar a mao.
+\begin{table}[t]
+\centering\small
+\caption{Classifica\c{c}\~ao por par de redes sob LOSO. `-fix' = $C=0{,}01$ (baseline); `-cv' = $C$ por valida\c{c}\~ao interna GroupKFold-por-site (grade $10^{-4}$--$10^{2}$). M3a seleciona por $|T_{uv}|$; M3b adiciona regress\~ao de FD ao crit\'erio (features brutas). $p$ vs M0: DeLong (pooled) e Nadeau-Bengio (por fold; teste apropriado sob LOSO). $p$ vs nulo: emp\'irico contra 200 sorteios de 7 pares (mesmo regime de $C$).}
+\label{tab:sevenpair}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Modelo & Features & $n_f$ & AUC pooled & AUC mean-fold $\pm$ sd & $p$ DeLong & $p$ N-B & $p$ nulo \\
+\midrule
+  M0-fix & 19.900 arestas ($C{=}0{,}01$) & 19900 & 0.724 & 0.709 $\pm$ 0.104 & -- & -- & -- \\
+  M0-cv & 19.900 arestas (CV) & 19900 & 0.725 & 0.723 $\pm$ 0.106 & -- & -- & -- \\
+  M1-fix & 7 pares ($C{=}0{,}01$) & 7 & 0.629 & 0.629 $\pm$ 0.095 & 3e-06 & 0.055 & 0.01 \\
+  M1-cv & 7 pares (CV) & 7 & 0.625 & 0.629 $\pm$ 0.094 & 6.1e-08 & 0.027 & 0.025 \\
+  M2-cv & 36 pares (CV) & 36 & 0.636 & 0.640 $\pm$ 0.088 & 5.1e-09 & 0.05 & -- \\
+  M3a-cv & 7 re-selec. $|T|$ (CV) & 7 & 0.587 & 0.612 $\pm$ 0.091 & $<$1e-9 & 0.016 & 0.34 \\
+  M3b-cv & 7 re-selec. $|T|$+FD (CV) & 7 & 0.622 & 0.628 $\pm$ 0.093 & 2.6e-08 & 0.025 & 0.03 \\
+  \midrule
+  nulo (CV) & 7 aleat.\ mediana [p95] & 7 & 0.573 [0.617] & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

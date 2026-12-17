@@ -1,0 +1,297 @@
+{
+  "atlas": "cc200",
+  "strategy": "filt_global",
+  "N": 884,
+  "method": "subject-level Pearson r(mean FD, mean pair connectivity)",
+  "source_loader": "sigma.experiments.roiseries.load_roiseries + QC",
+  "pairs": [
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "Subcort/Cereb",
+      "r": -0.013172,
+      "t": -0.3912,
+      "p": 0.6957349862316323,
+      "canonical": true
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "Visual",
+      "r": 0.059093,
+      "t": 1.758,
+      "p": 0.07908716319101534,
+      "canonical": false
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "Somatomotor",
+      "r": 0.009887,
+      "t": 0.2937,
+      "p": 0.7690917804150067,
+      "canonical": true
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "DorsalAttn",
+      "r": -0.036354,
+      "t": -1.0804,
+      "p": 0.2802738173119563,
+      "canonical": false
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "VentralAttn(Sal)",
+      "r": 0.027167,
+      "t": 0.8071,
+      "p": 0.4198149048229424,
+      "canonical": false
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "Limbic",
+      "r": 0.076042,
+      "t": 2.2649,
+      "p": 0.023761926220423453,
+      "canonical": false
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "Control(CEN)",
+      "r": -0.026444,
+      "t": -0.7856,
+      "p": 0.43230157412830716,
+      "canonical": true
+    },
+    {
+      "net_a": "Subcort/Cereb",
+      "net_b": "Default(DMN)",
+      "r": 0.019155,
+      "t": 0.569,
+      "p": 0.5695156882405286,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "Visual",
+      "r": 0.195408,
+      "t": 5.9174,
+      "p": 4.678143765137905e-09,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "Somatomotor",
+      "r": -0.07022,
+      "t": -2.0906,
+      "p": 0.03685085046195502,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "DorsalAttn",
+      "r": 0.005293,
+      "t": 0.1572,
+      "p": 0.8751221446876598,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "VentralAttn(Sal)",
+      "r": -0.09072,
+      "t": -2.7054,
+      "p": 0.006953998444598017,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "Limbic",
+      "r": -0.05287,
+      "t": -1.5724,
+      "p": 0.11622367269523222,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "Control(CEN)",
+      "r": -0.080699,
+      "t": -2.4045,
+      "p": 0.016400485188247042,
+      "canonical": false
+    },
+    {
+      "net_a": "Visual",
+      "net_b": "Default(DMN)",
+      "r": -0.057602,
+      "t": -1.7135,
+      "p": 0.08696500067428413,
+      "canonical": false
+    },
+    {
+      "net_a": "Somatomotor",
+      "net_b": "Somatomotor",
+      "r": 0.011767,
+      "t": 0.3495,
+      "p": 0.7267970697119085,
+      "canonical": true
+    },
+    {
+      "net_a": "Somatomotor",
+      "net_b": "DorsalAttn",
+      "r": 0.032791,
+      "t": 0.9744,
+      "p": 0.3301434724857207,
+      "canonical": false
+    },
+    {
+      "net_a": "Somatomotor",
+      "net_b": "VentralAttn(Sal)",
+      "r": 0.167471,
+      "t": 5.0449,
+      "p": 5.510174192849979e-07,
+      "canonical": false
+    },
+    {
+      "net_a": "Somatomotor",
+      "net_b": "Limbic",
+      "r": -0.159832,
+      "t": -4.8086,
+      "p": 1.7867089913622564e-06,
+      "canonical": false
+    },
+    {
+      "net_a": "Somatomotor",
+      "net_b": "Control(CEN)",
+      "r": 0.109721,
+      "t": 3.2783,
+      "p": 0.0010850620703460945,
+      "canonical": false
+    },
+    {
+      "net_a": "Somatomotor",
+      "net_b": "Default(DMN)",
+      "r": 0.176088,
+      "t": 5.3125,
+      "p": 1.369607659091074e-07,
+      "canonical": false
+    },
+    {
+      "net_a": "DorsalAttn",
+      "net_b": "DorsalAttn",
+      "r": 0.045378,
+      "t": 1.349,
+      "p": 0.17766750764123457,
+      "canonical": false
+    },
+    {
+      "net_a": "DorsalAttn",
+      "net_b": "VentralAttn(Sal)",
+      "r": 0.050141,
+      "t": 1.491,
+      "p": 0.1363196055532636,
+      "canonical": false
+    },
+    {
+      "net_a": "DorsalAttn",
+      "net_b": "Limbic",
+      "r": -0.138888,
+      "t": -4.1651,
+      "p": 3.41765671403297e-05,
+      "canonical": false
+    },
+    {
+      "net_a": "DorsalAttn",
+      "net_b": "Control(CEN)",
+      "r": 0.115702,
+      "t": 3.4594,
+      "p": 0.0005673348778950197,
+      "canonical": false
+    },
+    {
+      "net_a": "DorsalAttn",
+      "net_b": "Default(DMN)",
+      "r": 0.130171,
+      "t": 3.8991,
+      "p": 0.00010389583608415972,
+      "canonical": false
+    },
+    {
+      "net_a": "VentralAttn(Sal)",
+      "net_b": "VentralAttn(Sal)",
+      "r": -0.000373,
+      "t": -0.0111,
+      "p": 0.9911571303146278,
+      "canonical": true
+    },
+    {
+      "net_a": "VentralAttn(Sal)",
+      "net_b": "Limbic",
+      "r": 0.067627,
+      "t": 2.013,
+      "p": 0.04441507304737804,
+      "canonical": false
+    },
+    {
+      "net_a": "VentralAttn(Sal)",
+      "net_b": "Control(CEN)",
+      "r": 0.116961,
+      "t": 3.4976,
+      "p": 0.0004929666652041546,
+      "canonical": true
+    },
+    {
+      "net_a": "VentralAttn(Sal)",
+      "net_b": "Default(DMN)",
+      "r": 0.268033,
+      "t": 8.2625,
+      "p": 5.201259226467344e-16,
+      "canonical": false
+    },
+    {
+      "net_a": "Limbic",
+      "net_b": "Limbic",
+      "r": 0.169978,
+      "t": 5.1226,
+      "p": 3.7014332581494585e-07,
+      "canonical": false
+    },
+    {
+      "net_a": "Limbic",
+      "net_b": "Control(CEN)",
+      "r": 0.072792,
+      "t": 2.1676,
+      "p": 0.03045829798973982,
+      "canonical": false
+    },
+    {
+      "net_a": "Limbic",
+      "net_b": "Default(DMN)",
+      "r": -0.018195,
+      "t": -0.5404,
+      "p": 0.5890246035086372,
+      "canonical": false
+    },
+    {
+      "net_a": "Control(CEN)",
+      "net_b": "Control(CEN)",
+      "r": 0.063046,
+      "t": 1.8761,
+      "p": 0.06097264810275253,
+      "canonical": false
+    },
+    {
+      "net_a": "Control(CEN)",
+      "net_b": "Default(DMN)",
+      "r": 0.13431,
+      "t": 4.0253,
+      "p": 6.179707010841842e-05,
+      "canonical": false
+    },
+    {
+      "net_a": "Default(DMN)",
+      "net_b": "Default(DMN)",
+      "r": -0.052792,
+      "t": -1.57,
+      "p": 0.11676632068402794,
+      "canonical": true
+    }
+  ]
+}

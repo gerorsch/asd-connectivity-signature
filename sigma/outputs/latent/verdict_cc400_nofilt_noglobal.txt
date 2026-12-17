@@ -1,0 +1,1 @@
+SEM HEADROOM: nenhuma compressão linear supera a FC-completa → AE não-linear improvável

@@ -1,0 +1,58 @@
+{
+  "somato_somato_z": -5.044,
+  "somato_somato_negative": true,
+  "somato_somato_rank": 1,
+  "sign_agreement_7": "7/7",
+  "per_pair": [
+    {
+      "pair": "Subcort/Cereb|Subcort/Cereb",
+      "z_feature": -4.702,
+      "T_uv_linear": -1.741,
+      "sign_agree": true,
+      "rank_abs": 3
+    },
+    {
+      "pair": "Subcort/Cereb|Somatomotor",
+      "z_feature": 5.255,
+      "T_uv_linear": 2.28,
+      "sign_agree": true,
+      "rank_abs": 0
+    },
+    {
+      "pair": "Subcort/Cereb|Control(CEN)",
+      "z_feature": -4.769,
+      "T_uv_linear": -1.291,
+      "sign_agree": true,
+      "rank_abs": 2
+    },
+    {
+      "pair": "Somatomotor|Somatomotor",
+      "z_feature": -5.044,
+      "T_uv_linear": -2.348,
+      "sign_agree": true,
+      "rank_abs": 1
+    },
+    {
+      "pair": "VentralAttn(Sal)|VentralAttn(Sal)",
+      "z_feature": -3.057,
+      "T_uv_linear": -1.059,
+      "sign_agree": true,
+      "rank_abs": 5
+    },
+    {
+      "pair": "VentralAttn(Sal)|Control(CEN)",
+      "z_feature": -2.912,
+      "T_uv_linear": -0.717,
+      "sign_agree": true,
+      "rank_abs": 6
+    },
+    {
+      "pair": "Default(DMN)|Default(DMN)",
+      "z_feature": -3.895,
+      "T_uv_linear": -0.919,
+      "sign_agree": true,
+      "rank_abs": 4
+    }
+  ],
+  "passed": true
+}

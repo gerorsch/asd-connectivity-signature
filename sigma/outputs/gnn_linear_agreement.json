@@ -1,0 +1,26 @@
+{
+  "n_pairs": 36,
+  "r_with_linear": 0.227497,
+  "sign_concordance_count": 23,
+  "sign_concordance_fraction": 0.638889,
+  "gnn_n_sig": 24,
+  "linear_n_sig_baseline": 8,
+  "linear_n_sig_motion": 7,
+  "both_sig": 5,
+  "gnn_only_sig": 19,
+  "gnn_recovers_dmn": false,
+  "n_seeds": 20,
+  "split_half_r_fixed": 0.671683,
+  "split_half_median": 0.689674,
+  "split_half_ci95": [
+    -0.018475,
+    0.92062
+  ],
+  "gnn_auc_pooled": 0.634598,
+  "gnn_auc_meanfold": 0.636443,
+  "sources": {
+    "gnn": "confirm_structure_cc200_filt_global.json",
+    "linear": "dmn_linear_confirm_cc200_filt_global.json",
+    "gnn_auc": "braingnn_dyn_cc200_filt_global_gated_l10.001_loso.json"
+  }
+}

@@ -1,0 +1,21 @@
+% GERADO AUTOMATICAMENTE por sigma.figures.make_tables:table_gnn_summary em 2026-07-27 19:19.
+% Fonte(s): gnn_linear_agreement.json; determinism/determinism_matrix.json. NAO editar a mao — reexecutar o gerador.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Summary comparison of the linear permutation analysis and GNN gate interpretation. $r_{\text{split}}$: split-half Pearson correlation between disjoint seed halves; $r_{\text{lin}}$: Pearson correlation with the linear Stouffer contrast over 36 pairs.}
+  \label{tab:gnn_summary}
+  \begin{tabular}{lcc}
+    \toprule
+    Metric & Linear analysis & GNN gate interpretation \\
+    \midrule
+    Deterministic on CPU & Yes & Yes (20 seeds) \\
+    Deterministic on GPU & Yes & No \\
+    Split-half stability $r_{\text{split}}$ & 1.00 (exact) & 0.69 [95\,\% CI: -0.02, 0.92] \\
+    Agreement with linear $r_{\text{lin}}$ & 1.00 & 0.227 \\
+    Sign concordance & --- & 64\% (23/36) \\
+    Pairs BH-significant & 8 (7 after motion) & 24/36 \\
+    Recovers intra-DMN effect & Yes & No \\
+    \bottomrule
+  \end{tabular}
+\end{table}

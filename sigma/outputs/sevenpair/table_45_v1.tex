@@ -1,0 +1,18 @@
+% Auto-gerado por sigma.experiments.run_sevenpair — NAO editar a mao.
+\begin{table}[t]
+\centering\small
+\caption{Classifica\c{c}\~ao por par de redes sob LOSO (logreg L2, $C=0.01$ fixo, o mesmo estimador do baseline). M0 reproduz o baseline (pooled 0.724). `$p$ vs M0' = DeLong (predi\c{c}\~oes pooled) / Nadeau-Bengio (AUC por fold, vari\^ancia corrigida; o teste apropriado sob LOSO). `$p$ vs nulo' = $p$ emp\'irico contra 200 sorteios de 7 pares aleat\'orios. O DeLong pooled \'e anticonservador sob LOSO; a leitura honesta usa Nadeau-Bengio.}
+\label{tab:sevenpair}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Modelo & Features & $n_f$ & AUC pooled & AUC mean-fold $\pm$ sd & $p$ vs M0 (DeL./N-B) & $p$ vs nulo \\
+\midrule
+  M0 & baseline completo & 19900 & 0.724 & 0.709 $\pm$ 0.104 & -- & -- \\
+  M1 & 7 pares fixos & 7 & 0.629 & 0.629 $\pm$ 0.095 & 3e-06 / 0.055 & 0.01 \\
+  M2 & 36 pares & 36 & 0.646 & 0.649 $\pm$ 0.095 & -- & -- \\
+  M3 & 7 pares re-selec./fold & 7 & 0.601 & 0.609 $\pm$ 0.096 & $<$1e-9 / 0.035 & 0.18 \\
+  \midrule
+  nulo & 7 pares aleat.\ (mediana [p95]) & 7 & 0.574 [0.613] & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

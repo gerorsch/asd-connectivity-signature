@@ -1,0 +1,6 @@
+          dx_auc  site_auc
+none      0.7619    0.9559
+leakfree  0.7671    0.1992
+leaky     0.7671    0.2335
+
+DeLong p(leakfree vs none)=0.3478  Δdx=+0.0052

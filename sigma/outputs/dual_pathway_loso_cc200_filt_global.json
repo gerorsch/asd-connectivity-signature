@@ -1,0 +1,175 @@
+{
+  "atlas": "cc200",
+  "strategy": "filt_global",
+  "protocol": "loso",
+  "N": 884,
+  "epochs": 100,
+  "pretrain_epochs": 50,
+  "folds": [
+    {
+      "site": "CALTECH",
+      "n_test": 37,
+      "dual_auc": 0.6257309941520468,
+      "linear_auc": 0.6812865497076024,
+      "val_auc": 0.7729055258467022,
+      "best_epoch": 62
+    },
+    {
+      "site": "CMU",
+      "n_test": 5,
+      "dual_auc": 0.6666666666666666,
+      "linear_auc": 0.5,
+      "val_auc": 0.7754629629629629,
+      "best_epoch": 89
+    },
+    {
+      "site": "KKI",
+      "n_test": 39,
+      "dual_auc": 0.7283950617283951,
+      "linear_auc": 0.6512345679012346,
+      "val_auc": 0.77825311942959,
+      "best_epoch": 62
+    },
+    {
+      "site": "LEUVEN_1",
+      "n_test": 29,
+      "dual_auc": 0.6714285714285714,
+      "linear_auc": 0.6190476190476191,
+      "val_auc": 0.8097902097902098,
+      "best_epoch": 57
+    },
+    {
+      "site": "LEUVEN_2",
+      "n_test": 32,
+      "dual_auc": 0.6761133603238867,
+      "linear_auc": 0.757085020242915,
+      "val_auc": 0.83006993006993,
+      "best_epoch": 56
+    },
+    {
+      "site": "MAX_MUN",
+      "n_test": 42,
+      "dual_auc": 0.5671296296296297,
+      "linear_auc": 0.5625,
+      "val_auc": 0.790954415954416,
+      "best_epoch": 73
+    },
+    {
+      "site": "NYU",
+      "n_test": 171,
+      "dual_auc": 0.7784456248252726,
+      "linear_auc": 0.7792843164663125,
+      "val_auc": 0.7190123456790123,
+      "best_epoch": 58
+    },
+    {
+      "site": "OHSU",
+      "n_test": 23,
+      "dual_auc": 0.6742424242424243,
+      "linear_auc": 0.6439393939393939,
+      "val_auc": 0.7801857585139319,
+      "best_epoch": 55
+    },
+    {
+      "site": "OLIN",
+      "n_test": 25,
+      "dual_auc": 0.7207792207792209,
+      "linear_auc": 0.7207792207792207,
+      "val_auc": 0.793956043956044,
+      "best_epoch": 58
+    },
+    {
+      "site": "PITT",
+      "n_test": 45,
+      "dual_auc": 0.7529644268774703,
+      "linear_auc": 0.7569169960474308,
+      "val_auc": 0.7694262890341322,
+      "best_epoch": 54
+    },
+    {
+      "site": "SBL",
+      "n_test": 26,
+      "dual_auc": 0.5416666666666666,
+      "linear_auc": 0.5952380952380952,
+      "val_auc": 0.757554945054945,
+      "best_epoch": 83
+    },
+    {
+      "site": "SDSU",
+      "n_test": 33,
+      "dual_auc": 0.623015873015873,
+      "linear_auc": 0.6984126984126984,
+      "val_auc": 0.7552447552447552,
+      "best_epoch": 60
+    },
+    {
+      "site": "STANFORD",
+      "n_test": 36,
+      "dual_auc": 0.6594427244582043,
+      "linear_auc": 0.6563467492260062,
+      "val_auc": 0.7235714285714286,
+      "best_epoch": 85
+    },
+    {
+      "site": "TRINITY",
+      "n_test": 44,
+      "dual_auc": 0.691511387163561,
+      "linear_auc": 0.6542443064182194,
+      "val_auc": 0.748,
+      "best_epoch": 67
+    },
+    {
+      "site": "UCLA_1",
+      "n_test": 55,
+      "dual_auc": 0.7619047619047619,
+      "linear_auc": 0.7023809523809524,
+      "val_auc": 0.774074074074074,
+      "best_epoch": 98
+    },
+    {
+      "site": "UCLA_2",
+      "n_test": 20,
+      "dual_auc": 0.875,
+      "linear_auc": 0.8854166666666667,
+      "val_auc": 0.7766723842195541,
+      "best_epoch": 53
+    },
+    {
+      "site": "UM_1",
+      "n_test": 82,
+      "dual_auc": 0.7349033816425121,
+      "linear_auc": 0.7451690821256038,
+      "val_auc": 0.7870588235294117,
+      "best_epoch": 65
+    },
+    {
+      "site": "UM_2",
+      "n_test": 31,
+      "dual_auc": 0.8771929824561404,
+      "linear_auc": 0.9166666666666666,
+      "val_auc": 0.779020979020979,
+      "best_epoch": 57
+    },
+    {
+      "site": "USM",
+      "n_test": 61,
+      "dual_auc": 0.851258581235698,
+      "linear_auc": 0.8352402745995423,
+      "val_auc": 0.781557067271353,
+      "best_epoch": 54
+    },
+    {
+      "site": "YALE",
+      "n_test": 48,
+      "dual_auc": 0.8513986013986015,
+      "linear_auc": 0.8461538461538463,
+      "val_auc": 0.766158315177923,
+      "best_epoch": 65
+    }
+  ],
+  "linear_pooled": 0.723883671115505,
+  "dual_mean": 0.7164595470297801,
+  "dual_std": 0.09399388111333311,
+  "linear_mean": 0.7103671511010012,
+  "linear_std": 0.10497485431832686
+}

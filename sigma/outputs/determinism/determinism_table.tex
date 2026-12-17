@@ -1,0 +1,16 @@
+% Auto-gerado por sigma.experiments.determinism_check — NAO editar a mao.
+\begin{table}[t]
+\centering\small
+\caption{Reprodutibilidade bit a bit da trilha GNN em CPU (seed 42, duas execu\c{c}\~oes por c\'elula, 80 \'epocas). `Idet.\ bit a bit' compara \texttt{np.array\_equal} dos gates da conv1; $\max|\Delta|$ \'e a maior diferen\c{c}a absoluta entre as duas execu\c{c}\~oes. A alega\c{c}\~ao \'e reprodutibilidade bit a bit em CPU com n\'umero de threads fixado (configs C/D, OMP=1); as configs B/D em modo estrito n\~ao lan\c{c}aram exce\c{c}\~ao (nenhuma opera\c{c}\~ao n\~ao-determin\'istica foi invocada).}
+\label{tab:determinism}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Config & OMP threads & Algoritmos det. & Idet.\ bit a bit & $\max|\Delta|$ \\
+\midrule
+  A & default & on (warn-only, shipped) & sim & $0$ \\
+  B & default & on (strict) & sim & $0$ \\
+  C & 1 & on (warn-only, shipped) & sim & $0$ \\
+  D & 1 & on (strict) & sim & $0$ \\
+\bottomrule
+\end{tabular}
+\end{table}

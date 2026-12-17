@@ -1,0 +1,25 @@
+{
+  "model": "brnet",
+  "atlas": "cc200",
+  "lam": 0.5,
+  "anchor_ctrl": true,
+  "k": 199,
+  "seeds": [
+    42
+  ],
+  "per_seed": [
+    {
+      "seed": 42,
+      "pooled_auc": 0.5252615752183226,
+      "mean_fold_auc": 0.5859635784897707,
+      "acc": 0.5237556561085973,
+      "adv_corr2": 0.5532326228163613
+    }
+  ],
+  "mean_fold_auc_mean": 0.5859635784897707,
+  "mean_fold_auc_std": 0.0,
+  "pooled_auc_mean": 0.5252615752183226,
+  "pooled_auc_std": 0.0,
+  "acc_mean": 0.5237556561085973,
+  "acc_std": 0.0
+}

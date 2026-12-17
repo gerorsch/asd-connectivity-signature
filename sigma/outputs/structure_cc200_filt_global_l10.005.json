@@ -1,0 +1,532 @@
+{
+  "atlas": "cc200",
+  "k": 199,
+  "l1": 0.005,
+  "epochs": 80,
+  "fixed": false,
+  "gate_stats": {
+    "mean": 0.6753748655319214,
+    "std": 0.39407479763031006,
+    "frac_lt0_1": 0.18557291666666667,
+    "frac_gt0_9": 0.5291364583333333,
+    "frac_mid": 0.285290625
+  },
+  "yeo_names": {
+    "0": "Subcort/Cereb",
+    "1": "Visual",
+    "2": "Somatomotor",
+    "3": "DorsalAttn",
+    "4": "VentralAttn(Sal)",
+    "5": "Limbic",
+    "6": "Control(CEN)",
+    "7": "Default(DMN)"
+  },
+  "network_importance": [
+    [
+      0.7895,
+      0.8042,
+      0.8394,
+      0.868,
+      0.8986,
+      0.656,
+      0.6786,
+      0.5442
+    ],
+    [
+      0.8042,
+      0.7897,
+      0.8331,
+      0.861,
+      0.9008,
+      0.6448,
+      0.6728,
+      0.5261
+    ],
+    [
+      0.8394,
+      0.8331,
+      0.8208,
+      0.8741,
+      0.8991,
+      0.7094,
+      0.7231,
+      0.5995
+    ],
+    [
+      0.868,
+      0.861,
+      0.8741,
+      0.8838,
+      0.9156,
+      0.7702,
+      0.7595,
+      0.6726
+    ],
+    [
+      0.8986,
+      0.9008,
+      0.8991,
+      0.9156,
+      0.9244,
+      0.8387,
+      0.8254,
+      0.7663
+    ],
+    [
+      0.656,
+      0.6448,
+      0.7094,
+      0.7702,
+      0.8387,
+      0.4234,
+      0.52,
+      0.3158
+    ],
+    [
+      0.6786,
+      0.6728,
+      0.7231,
+      0.7595,
+      0.8254,
+      0.52,
+      0.5617,
+      0.4223
+    ],
+    [
+      0.5442,
+      0.5261,
+      0.5995,
+      0.6726,
+      0.7663,
+      0.3158,
+      0.4223,
+      0.2237
+    ]
+  ],
+  "network_asd_minus_td": [
+    [
+      -0.0155,
+      -0.0083,
+      0.0,
+      -0.0148,
+      -0.0242,
+      -0.0073,
+      -0.0432,
+      -0.0113
+    ],
+    [
+      -0.0083,
+      0.0084,
+      0.0135,
+      -0.0088,
+      -0.0219,
+      0.0068,
+      -0.0355,
+      0.0048
+    ],
+    [
+      0.0,
+      0.0135,
+      0.0224,
+      -0.0022,
+      -0.0166,
+      0.0217,
+      -0.0209,
+      0.0216
+    ],
+    [
+      -0.0148,
+      -0.0088,
+      -0.0022,
+      -0.0141,
+      -0.022,
+      -0.0132,
+      -0.0405,
+      -0.0171
+    ],
+    [
+      -0.0242,
+      -0.0219,
+      -0.0166,
+      -0.022,
+      -0.029,
+      -0.0296,
+      -0.0513,
+      -0.0414
+    ],
+    [
+      -0.0073,
+      0.0068,
+      0.0217,
+      -0.0132,
+      -0.0296,
+      0.0073,
+      -0.0382,
+      0.0072
+    ],
+    [
+      -0.0432,
+      -0.0355,
+      -0.0209,
+      -0.0405,
+      -0.0513,
+      -0.0382,
+      -0.0751,
+      -0.0456
+    ],
+    [
+      -0.0113,
+      0.0048,
+      0.0216,
+      -0.0171,
+      -0.0414,
+      0.0072,
+      -0.0456,
+      0.0036
+    ]
+  ],
+  "range_importance": {
+    "short": [
+      0.6878208585861887,
+      -0.01282933800807349
+    ],
+    "mid": [
+      0.698599214909202,
+      -0.01097865257561069
+    ],
+    "long": [
+      0.6697027971151885,
+      -0.013261986454001203
+    ],
+    "_format": "(import\u00e2ncia_m\u00e9dia, asd_menos_td)"
+  },
+  "top_network_pairs_asd_vs_td": [
+    [
+      "Control(CEN)",
+      "Control(CEN)",
+      -0.0751
+    ],
+    [
+      "VentralAttn(Sal)",
+      "Control(CEN)",
+      -0.0513
+    ],
+    [
+      "Control(CEN)",
+      "Default(DMN)",
+      -0.0456
+    ],
+    [
+      "Subcort/Cereb",
+      "Control(CEN)",
+      -0.0432
+    ],
+    [
+      "VentralAttn(Sal)",
+      "Default(DMN)",
+      -0.0414
+    ],
+    [
+      "DorsalAttn",
+      "Control(CEN)",
+      -0.0405
+    ],
+    [
+      "Limbic",
+      "Control(CEN)",
+      -0.0382
+    ],
+    [
+      "Visual",
+      "Control(CEN)",
+      -0.0355
+    ],
+    [
+      "VentralAttn(Sal)",
+      "Limbic",
+      -0.0296
+    ],
+    [
+      "VentralAttn(Sal)",
+      "VentralAttn(Sal)",
+      -0.029
+    ],
+    [
+      "Subcort/Cereb",
+      "VentralAttn(Sal)",
+      -0.0242
+    ],
+    [
+      "Somatomotor",
+      "Somatomotor",
+      0.0224
+    ],
+    [
+      "DorsalAttn",
+      "VentralAttn(Sal)",
+      -0.022
+    ],
+    [
+      "Visual",
+      "VentralAttn(Sal)",
+      -0.0219
+    ],
+    [
+      "Somatomotor",
+      "Limbic",
+      0.0217
+    ]
+  ],
+  "top_edges_asd_vs_td": [
+    {
+      "roi_i": 27,
+      "roi_j": 139,
+      "net_i": "Somatomotor",
+      "net_j": "Default(DMN)",
+      "dist_mm": 97.0,
+      "asd_minus_td": 0.153,
+      "asd": 0.5471,
+      "td": 0.3941
+    },
+    {
+      "roi_i": 21,
+      "roi_j": 22,
+      "net_i": "Default(DMN)",
+      "net_j": "Control(CEN)",
+      "dist_mm": 49.4,
+      "asd_minus_td": -0.1453,
+      "asd": 0.4773,
+      "td": 0.6226
+    },
+    {
+      "roi_i": 4,
+      "roi_j": 124,
+      "net_i": "Default(DMN)",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 36.0,
+      "asd_minus_td": -0.1443,
+      "asd": 0.5871,
+      "td": 0.7314
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 182,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Control(CEN)",
+      "dist_mm": 34.8,
+      "asd_minus_td": -0.143,
+      "asd": 0.6495,
+      "td": 0.7925
+    },
+    {
+      "roi_i": 21,
+      "roi_j": 124,
+      "net_i": "Default(DMN)",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 46.6,
+      "asd_minus_td": -0.1427,
+      "asd": 0.6048,
+      "td": 0.7475
+    },
+    {
+      "roi_i": 22,
+      "roi_j": 166,
+      "net_i": "Control(CEN)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 22.2,
+      "asd_minus_td": -0.1414,
+      "asd": 0.6239,
+      "td": 0.7653
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 190,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 18.3,
+      "asd_minus_td": -0.1414,
+      "asd": 0.5951,
+      "td": 0.7364
+    },
+    {
+      "roi_i": 22,
+      "roi_j": 182,
+      "net_i": "Control(CEN)",
+      "net_j": "Control(CEN)",
+      "dist_mm": 23.0,
+      "asd_minus_td": -0.1399,
+      "asd": 0.5328,
+      "td": 0.6728
+    },
+    {
+      "roi_i": 81,
+      "roi_j": 124,
+      "net_i": "Default(DMN)",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 106.0,
+      "asd_minus_td": -0.1398,
+      "asd": 0.5745,
+      "td": 0.7143
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 148,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Control(CEN)",
+      "dist_mm": 33.3,
+      "asd_minus_td": -0.1392,
+      "asd": 0.6132,
+      "td": 0.7524
+    },
+    {
+      "roi_i": 4,
+      "roi_j": 22,
+      "net_i": "Default(DMN)",
+      "net_j": "Control(CEN)",
+      "dist_mm": 36.1,
+      "asd_minus_td": -0.1391,
+      "asd": 0.4548,
+      "td": 0.5939
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 172,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 39.0,
+      "asd_minus_td": -0.1384,
+      "asd": 0.6206,
+      "td": 0.759
+    },
+    {
+      "roi_i": 103,
+      "roi_j": 124,
+      "net_i": "Default(DMN)",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 37.6,
+      "asd_minus_td": -0.1378,
+      "asd": 0.5816,
+      "td": 0.7194
+    },
+    {
+      "roi_i": 56,
+      "roi_j": 124,
+      "net_i": "Limbic",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 49.6,
+      "asd_minus_td": -0.1361,
+      "asd": 0.6804,
+      "td": 0.8165
+    },
+    {
+      "roi_i": 27,
+      "roi_j": 77,
+      "net_i": "Somatomotor",
+      "net_j": "Limbic",
+      "dist_mm": 124.9,
+      "asd_minus_td": 0.136,
+      "asd": 0.5587,
+      "td": 0.4228
+    },
+    {
+      "roi_i": 22,
+      "roi_j": 56,
+      "net_i": "Control(CEN)",
+      "net_j": "Limbic",
+      "dist_mm": 33.2,
+      "asd_minus_td": -0.1353,
+      "asd": 0.5563,
+      "td": 0.6917
+    },
+    {
+      "roi_i": 22,
+      "roi_j": 50,
+      "net_i": "Control(CEN)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 49.2,
+      "asd_minus_td": -0.1348,
+      "asd": 0.4909,
+      "td": 0.6257
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 132,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 24.0,
+      "asd_minus_td": -0.1346,
+      "asd": 0.5852,
+      "td": 0.7198
+    },
+    {
+      "roi_i": 22,
+      "roi_j": 190,
+      "net_i": "Control(CEN)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 41.4,
+      "asd_minus_td": -0.1341,
+      "asd": 0.479,
+      "td": 0.6131
+    },
+    {
+      "roi_i": 94,
+      "roi_j": 124,
+      "net_i": "Control(CEN)",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 34.9,
+      "asd_minus_td": -0.1341,
+      "asd": 0.6262,
+      "td": 0.7603
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 173,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 97.9,
+      "asd_minus_td": -0.1338,
+      "asd": 0.6154,
+      "td": 0.7492
+    },
+    {
+      "roi_i": 27,
+      "roi_j": 31,
+      "net_i": "Somatomotor",
+      "net_j": "Limbic",
+      "dist_mm": 109.6,
+      "asd_minus_td": 0.1333,
+      "asd": 0.6039,
+      "td": 0.4706
+    },
+    {
+      "roi_i": 31,
+      "roi_j": 139,
+      "net_i": "Limbic",
+      "net_j": "Default(DMN)",
+      "dist_mm": 20.9,
+      "asd_minus_td": 0.1326,
+      "asd": 0.2753,
+      "td": 0.1426
+    },
+    {
+      "roi_i": 45,
+      "roi_j": 124,
+      "net_i": "Default(DMN)",
+      "net_j": "VentralAttn(Sal)",
+      "dist_mm": 82.9,
+      "asd_minus_td": -0.1324,
+      "asd": 0.6305,
+      "td": 0.7628
+    },
+    {
+      "roi_i": 124,
+      "roi_j": 138,
+      "net_i": "VentralAttn(Sal)",
+      "net_j": "Default(DMN)",
+      "dist_mm": 53.8,
+      "asd_minus_td": -0.1322,
+      "asd": 0.5898,
+      "td": 0.722
+    }
+  ]
+}

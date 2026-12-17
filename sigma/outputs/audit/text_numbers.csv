@@ -1,0 +1,320 @@
+file,line,section,token,value,context
+01_problem_statement.tex,25,Resting-state fMRI and the Promise of Connectivity Biomarkers,17,17.0,rs-fMRI data from 17 international sites (subsequently expan
+01_problem_statement.tex,40,The Accuracy Saturation Problem,17,17.0,"ABIDE aggregates data from 17--20 sites with different scanners, acqu"
+01_problem_statement.tex,40,The Accuracy Saturation Problem,-20,-20.0,"ABIDE aggregates data from 17--20 sites with different scanners, acquisit"
+01_problem_statement.tex,52,The Accuracy Saturation Problem,0.72,0.72,AUC $\approx 0.72$--$0.74$ on ABIDE  . Han~et~al.\
+01_problem_statement.tex,52,The Accuracy Saturation Problem,0.74,0.74,AUC $\approx 0.72$--$0.74$ on ABIDE  . Han~et~al.\
+02_literature_review.tex,13,The ABIDE Corpus and Multi-Site rs-fMRI,1100,1100.0,textsc{ABIDE}~I provides data from over 1100
+02_literature_review.tex,14,The ABIDE Corpus and Multi-Site rs-fMRI,17,17.0,individuals across 17 sites. Preprocessed derivatives were su
+02_literature_review.tex,34,Classification Studies and the Linear Baseline,0.60,0.6,. Nielsen~et~al.\ reported AUC $\approx 0.60$--$0.65$ with
+02_literature_review.tex,34,Classification Studies and the Linear Baseline,0.65,0.65,n~et~al.\ reported AUC $\approx 0.60$--$0.65$ with
+02_literature_review.tex,39,Classification Studies and the Linear Baseline,0.67,0.67,"reported AUC $\approx 0.67$, and showed that this linear model was"
+02_literature_review.tex,47,Classification Studies and the Linear Baseline,0.80,0.8,"site leakage, reported accuracies reach 0.80 or higher; under"
+02_literature_review.tex,48,Classification Studies and the Linear Baseline,0.72,0.72,"}, the ceiling is consistently $\approx 0.72$--$0.74$"
+02_literature_review.tex,48,Classification Studies and the Linear Baseline,0.74,0.74,eiling is consistently $\approx 0.72$--$0.74$
+02_literature_review.tex,69,Graph Neural Networks for Brain Connectivity,"0,1",1.0,"assigned continuous gates $a_{ij} \in [0,1]$"
+02_literature_review.tex,92,Reproducibility in Neuroimaging,20,20.0,"ciations, often derived from samples of 20--100 participants, fail to"
+02_literature_review.tex,92,Reproducibility in Neuroimaging,-100,-100.0,"tions, often derived from samples of 20--100 participants, fail to"
+02_literature_review.tex,107,Reproducibility in Neuroimaging,20,20.0,n on ABIDE is only moderately stable at 20 seeds (split-half
+02_literature_review.tex,108,Reproducibility in Neuroimaging,0.67,0.67,$r = 0.67$) and non-reproducible on GPU.
+02_literature_review.tex,163,Multiple Testing and Statistical Validity in Connectivity Analyses,200,200.0,"$R(R-1)/2$ edges; at CC200   that is 19{,}900 tests. Studies that"
+02_literature_review.tex,163,Multiple Testing and Statistical Validity in Connectivity Analyses,19,19.0,"$R(R-1)/2$ edges; at CC200   that is 19{,}900 tests. Studies that threshold"
+02_literature_review.tex,163,Multiple Testing and Statistical Validity in Connectivity Analyses,900,900.0,"(R-1)/2$ edges; at CC200   that is 19{,}900 tests. Studies that threshold"
+02_literature_review.tex,164,Multiple Testing and Statistical Validity in Connectivity Analyses,0.05,0.05,at $p < 0.05$ without correction face an enormous mu
+02_literature_review.tex,165,Multiple Testing and Statistical Validity in Connectivity Analyses,36,36.0,"Even at the level of network pairs, 36 tests require correction."
+02_literature_review.tex,184,Summary and Gap Statement,0.72,0.72,"saturates near AUC $\approx 0.72$--$0.74$, and (iii) the DMN, sensorimot"
+02_literature_review.tex,184,Summary and Gap Statement,0.74,0.74,"saturates near AUC $\approx 0.72$--$0.74$, and (iii) the DMN, sensorimotor,"
+03_models_and_methods.tex,27,,5000,5000.0,pipeline. A single inference protocol (5000-label
+03_models_and_methods.tex,31,,36,36.0,$\rightarrow$ 36 Yeo network pairs) and a gated-edge GNN
+03_models_and_methods.tex,32,,20,20.0,(20 CPU seeds $\rightarrow$ per-edge gates
+03_models_and_methods.tex,32,,36,36.0,ightarrow$ per-edge gates $\rightarrow$ 36
+03_models_and_methods.tex,140,L2-Regularised Logistic Regression,"0,1",1.0,"predicted ASD probability, $y_s \in \{0,1\}$ is the true label, and"
+03_models_and_methods.tex,143,L2-Regularised Logistic Regression,"19,900",19900.0,"on the high-dimensional ($\sim$19,900) edge space while preserving a closed-f"
+03_models_and_methods.tex,154,L2-Regularised Logistic Regression,0.724,0.724,pooled AUC 0.724 on the present cohort.
+03_models_and_methods.tex,189,Dimensionality Reduction as Preprocessing,"19,900",19900.0,"($\sim$19,900 edges for CC200), dimensionality reduct"
+03_models_and_methods.tex,189,Dimensionality Reduction as Preprocessing,200,200.0,"($\sim$19,900 edges for CC200), dimensionality reduction is frequentl"
+03_models_and_methods.tex,269,Limitations of Deep Learning in Connectome Analysis,10,10.0,"advantage, even approaching $N=10{,}000$  . This is"
+03_models_and_methods.tex,269,Limitations of Deep Learning in Connectome Analysis,000,0.0,"advantage, even approaching $N=10{,}000$  . This is"
+03_models_and_methods.tex,361,Non-Determinism in GPU-Accelerated GNNs,20,20.0,"ution, and quantifying stability across 20 independent seeds"
+03_models_and_methods.tex,427,Permutation Testing,5000,5000.0,label permutation  . For each of $P = 5000$
+03_models_and_methods.tex,440,Permutation Testing,2\times10^{-4},0.0002,imum attainable $p$ of $1/(P+1) \approx 2\times10^{-4}$ at
+03_models_and_methods.tex,441,Permutation Testing,5000,5000.0,$P = 5000$; the ``$+1$'' term follows   and ensur
+03_models_and_methods.tex,448,False Discovery Rate Control,36,36.0,Multiple comparisons across the 36 Yeo-network pairs are controlled
+03_models_and_methods.tex,451,False Discovery Rate Control,0.05,0.05,eses at a pre-specified level $\alpha = 0.05$.
+03_models_and_methods.tex,457,False Discovery Rate Control,36,36.0,"$\{\hat{p}_{uv}\}_{uv=1}^{36}$, and all reported $q$-values"
+04_results.tex,23,Cohort Characteristics and Quality Control,0.2,0.2,"FD $< 0.2$~mm and $\geq 16$ usable frames), the r"
+04_results.tex,23,Cohort Characteristics and Quality Control,16,16.0,"FD $< 0.2$~mm and $\geq 16$ usable frames), the retained cohort"
+04_results.tex,24,Cohort Characteristics and Quality Control,884,884.0,"comprised \textbf{884 participants} (408 ASD, 476 TD) across"
+04_results.tex,24,Cohort Characteristics and Quality Control,408,408.0,"comprised \textbf{884 participants} (408 ASD, 476 TD) across 20 sites."
+04_results.tex,24,Cohort Characteristics and Quality Control,476,476.0,"sed \textbf{884 participants} (408 ASD, 476 TD) across 20 sites."
+04_results.tex,24,Cohort Characteristics and Quality Control,20,20.0,"participants} (408 ASD, 476 TD) across 20 sites."
+04_results.tex,33,Cohort Characteristics and Quality Control,10,10.0,es marked $\dagger$ have per-group $n < 10$ and are
+04_results.tex,41,Cohort Characteristics and Quality Control,73,73.0,NYU        & 73 & 98 & 171 & 0.071 \\
+04_results.tex,41,Cohort Characteristics and Quality Control,98,98.0,NYU        & 73 & 98 & 171 & 0.071 \\
+04_results.tex,41,Cohort Characteristics and Quality Control,171,171.0,NYU        & 73 & 98 & 171 & 0.071 \\
+04_results.tex,41,Cohort Characteristics and Quality Control,0.071,0.071,NYU        & 73 & 98 & 171 & 0.071 \\
+04_results.tex,42,Cohort Characteristics and Quality Control,53,53.0,UM\_1      & 53 & 43 &  96 & 0.082 \\
+04_results.tex,42,Cohort Characteristics and Quality Control,43,43.0,UM\_1      & 53 & 43 &  96 & 0.082 \\
+04_results.tex,42,Cohort Characteristics and Quality Control,96,96.0,UM\_1      & 53 & 43 &  96 & 0.082 \\
+04_results.tex,42,Cohort Characteristics and Quality Control,0.082,0.082,UM\_1      & 53 & 43 &  96 & 0.082 \\
+04_results.tex,43,Cohort Characteristics and Quality Control,43,43.0,USM        & 43 &  0 &  43 & 0.096 \\
+04_results.tex,43,Cohort Characteristics and Quality Control,43,43.0,USM        & 43 &  0 &  43 & 0.096 \\
+04_results.tex,43,Cohort Characteristics and Quality Control,0.096,0.096,USM        & 43 &  0 &  43 & 0.096 \\
+04_results.tex,44,Cohort Characteristics and Quality Control,28,28.0,UCLA\_1    & 28 & 33 &  61 & 0.079 \\
+04_results.tex,44,Cohort Characteristics and Quality Control,33,33.0,UCLA\_1    & 28 & 33 &  61 & 0.079 \\
+04_results.tex,44,Cohort Characteristics and Quality Control,61,61.0,UCLA\_1    & 28 & 33 &  61 & 0.079 \\
+04_results.tex,44,Cohort Characteristics and Quality Control,0.079,0.079,UCLA\_1    & 28 & 33 &  61 & 0.079 \\
+04_results.tex,45,Cohort Characteristics and Quality Control,15,15.0,LEUVEN\_2  & 15 & 27 &  42 & 0.063 \\
+04_results.tex,45,Cohort Characteristics and Quality Control,27,27.0,LEUVEN\_2  & 15 & 27 &  42 & 0.063 \\
+04_results.tex,45,Cohort Characteristics and Quality Control,42,42.0,LEUVEN\_2  & 15 & 27 &  42 & 0.063 \\
+04_results.tex,45,Cohort Characteristics and Quality Control,0.063,0.063,LEUVEN\_2  & 15 & 27 &  42 & 0.063 \\
+04_results.tex,46,Cohort Characteristics and Quality Control,19,19.0,TRINITY    & 19 & 25 &  44 & 0.058 \\
+04_results.tex,46,Cohort Characteristics and Quality Control,25,25.0,TRINITY    & 19 & 25 &  44 & 0.058 \\
+04_results.tex,46,Cohort Characteristics and Quality Control,44,44.0,TRINITY    & 19 & 25 &  44 & 0.058 \\
+04_results.tex,46,Cohort Characteristics and Quality Control,0.058,0.058,TRINITY    & 19 & 25 &  44 & 0.058 \\
+04_results.tex,47,Cohort Characteristics and Quality Control,27,27.0,PITT       & 27 & 27 &  54 & 0.088 \\
+04_results.tex,47,Cohort Characteristics and Quality Control,27,27.0,PITT       & 27 & 27 &  54 & 0.088 \\
+04_results.tex,47,Cohort Characteristics and Quality Control,54,54.0,PITT       & 27 & 27 &  54 & 0.088 \\
+04_results.tex,47,Cohort Characteristics and Quality Control,0.088,0.088,PITT       & 27 & 27 &  54 & 0.088 \\
+04_results.tex,48,Cohort Characteristics and Quality Control,20,20.0,STANFORD   & 20 & 20 &  40 & 0.084 \\
+04_results.tex,48,Cohort Characteristics and Quality Control,20,20.0,STANFORD   & 20 & 20 &  40 & 0.084 \\
+04_results.tex,48,Cohort Characteristics and Quality Control,40,40.0,STANFORD   & 20 & 20 &  40 & 0.084 \\
+04_results.tex,48,Cohort Characteristics and Quality Control,0.084,0.084,STANFORD   & 20 & 20 &  40 & 0.084 \\
+04_results.tex,49,Cohort Characteristics and Quality Control,28,28.0,YALE       & 28 & 28 &  56 & 0.077 \\
+04_results.tex,49,Cohort Characteristics and Quality Control,28,28.0,YALE       & 28 & 28 &  56 & 0.077 \\
+04_results.tex,49,Cohort Characteristics and Quality Control,56,56.0,YALE       & 28 & 28 &  56 & 0.077 \\
+04_results.tex,49,Cohort Characteristics and Quality Control,0.077,0.077,YALE       & 28 & 28 &  56 & 0.077 \\
+04_results.tex,50,Cohort Characteristics and Quality Control,19,19.0,CALTECH    & 19 & 19 &  38 & 0.091 \\
+04_results.tex,50,Cohort Characteristics and Quality Control,19,19.0,CALTECH    & 19 & 19 &  38 & 0.091 \\
+04_results.tex,50,Cohort Characteristics and Quality Control,38,38.0,CALTECH    & 19 & 19 &  38 & 0.091 \\
+04_results.tex,50,Cohort Characteristics and Quality Control,0.091,0.091,CALTECH    & 19 & 19 &  38 & 0.091 \\
+04_results.tex,51,Cohort Characteristics and Quality Control,14,14.0,SDSU       & 14 & 22 &  36 & 0.075 \\
+04_results.tex,51,Cohort Characteristics and Quality Control,22,22.0,SDSU       & 14 & 22 &  36 & 0.075 \\
+04_results.tex,51,Cohort Characteristics and Quality Control,36,36.0,SDSU       & 14 & 22 &  36 & 0.075 \\
+04_results.tex,51,Cohort Characteristics and Quality Control,0.075,0.075,SDSU       & 14 & 22 &  36 & 0.075 \\
+04_results.tex,52,Cohort Characteristics and Quality Control,14,14.0,MAXMUN     & 14 & 33 &  47 & 0.066 \\
+04_results.tex,52,Cohort Characteristics and Quality Control,33,33.0,MAXMUN     & 14 & 33 &  47 & 0.066 \\
+04_results.tex,52,Cohort Characteristics and Quality Control,47,47.0,MAXMUN     & 14 & 33 &  47 & 0.066 \\
+04_results.tex,52,Cohort Characteristics and Quality Control,0.066,0.066,MAXMUN     & 14 & 33 &  47 & 0.066 \\
+04_results.tex,53,Cohort Characteristics and Quality Control,13,13.0,OHSU       & 13 & 15 &  28 & 0.083 \\
+04_results.tex,53,Cohort Characteristics and Quality Control,15,15.0,OHSU       & 13 & 15 &  28 & 0.083 \\
+04_results.tex,53,Cohort Characteristics and Quality Control,28,28.0,OHSU       & 13 & 15 &  28 & 0.083 \\
+04_results.tex,53,Cohort Characteristics and Quality Control,0.083,0.083,OHSU       & 13 & 15 &  28 & 0.083 \\
+04_results.tex,54,Cohort Characteristics and Quality Control,15,15.0,SBL        & 15 & 15 &  30 & 0.069 \\
+04_results.tex,54,Cohort Characteristics and Quality Control,15,15.0,SBL        & 15 & 15 &  30 & 0.069 \\
+04_results.tex,54,Cohort Characteristics and Quality Control,30,30.0,SBL        & 15 & 15 &  30 & 0.069 \\
+04_results.tex,54,Cohort Characteristics and Quality Control,0.069,0.069,SBL        & 15 & 15 &  30 & 0.069 \\
+04_results.tex,55,Cohort Characteristics and Quality Control,20,20.0,KKI        & 20 & 28 &  48 & 0.059 \\
+04_results.tex,55,Cohort Characteristics and Quality Control,28,28.0,KKI        & 20 & 28 &  48 & 0.059 \\
+04_results.tex,55,Cohort Characteristics and Quality Control,48,48.0,KKI        & 20 & 28 &  48 & 0.059 \\
+04_results.tex,55,Cohort Characteristics and Quality Control,0.059,0.059,KKI        & 20 & 28 &  48 & 0.059 \\
+04_results.tex,56,Cohort Characteristics and Quality Control,16,16.0,OLIN       & 16 & 13 &  29 & 0.101 \\
+04_results.tex,56,Cohort Characteristics and Quality Control,13,13.0,OLIN       & 16 & 13 &  29 & 0.101 \\
+04_results.tex,56,Cohort Characteristics and Quality Control,29,29.0,OLIN       & 16 & 13 &  29 & 0.101 \\
+04_results.tex,56,Cohort Characteristics and Quality Control,0.101,0.101,OLIN       & 16 & 13 &  29 & 0.101 \\
+04_results.tex,57,Cohort Characteristics and Quality Control,14,14.0,LEUVEN\_1  & 14 & 34 &  48 & 0.062 \\
+04_results.tex,57,Cohort Characteristics and Quality Control,34,34.0,LEUVEN\_1  & 14 & 34 &  48 & 0.062 \\
+04_results.tex,57,Cohort Characteristics and Quality Control,48,48.0,LEUVEN\_1  & 14 & 34 &  48 & 0.062 \\
+04_results.tex,57,Cohort Characteristics and Quality Control,0.062,0.062,LEUVEN\_1  & 14 & 34 &  48 & 0.062 \\
+04_results.tex,58,Cohort Characteristics and Quality Control,13,13.0,GU         & 13 & 16 &  29 & 0.078 \\
+04_results.tex,58,Cohort Characteristics and Quality Control,16,16.0,GU         & 13 & 16 &  29 & 0.078 \\
+04_results.tex,58,Cohort Characteristics and Quality Control,29,29.0,GU         & 13 & 16 &  29 & 0.078 \\
+04_results.tex,58,Cohort Characteristics and Quality Control,0.078,0.078,GU         & 13 & 16 &  29 & 0.078 \\
+04_results.tex,59,Cohort Characteristics and Quality Control,16,16.0,UCLA\_2$\dagger$   &  2 & 16 &  18 & 0.071 \\
+04_results.tex,59,Cohort Characteristics and Quality Control,18,18.0,UCLA\_2$\dagger$   &  2 & 16 &  18 & 0.071 \\
+04_results.tex,59,Cohort Characteristics and Quality Control,0.071,0.071,UCLA\_2$\dagger$   &  2 & 16 &  18 & 0.071 \\
+04_results.tex,60,Cohort Characteristics and Quality Control,13,13.0,CMU$\dagger$       &  2 & 13 &  15 & 0.087 \\
+04_results.tex,60,Cohort Characteristics and Quality Control,15,15.0,CMU$\dagger$       &  2 & 13 &  15 & 0.087 \\
+04_results.tex,60,Cohort Characteristics and Quality Control,0.087,0.087,CMU$\dagger$       &  2 & 13 &  15 & 0.087 \\
+04_results.tex,62,Cohort Characteristics and Quality Control,408,408.0,\textbf{Total} & \textbf{408} & \textbf{476} & \textbf{884} & 0.078
+04_results.tex,62,Cohort Characteristics and Quality Control,476,476.0,\textbf{Total} & \textbf{408} & \textbf{476} & \textbf{884} & 0.078 \\
+04_results.tex,62,Cohort Characteristics and Quality Control,884,884.0,& \textbf{408} & \textbf{476} & \textbf{884} & 0.078 \\
+04_results.tex,62,Cohort Characteristics and Quality Control,0.078,0.078,bf{408} & \textbf{476} & \textbf{884} & 0.078 \\
+04_results.tex,71,Cohort Characteristics and Quality Control,20,20.0,"mple sizes (ASD left, TD right) for the 20 retained"
+04_results.tex,74,Cohort Characteristics and Quality Control,10,10.0,es marked $\dagger$ have per-group $n < 10$ and are excluded in the
+04_results.tex,81,Cohort Characteristics and Quality Control,0.089,0.089,($\bar{\text{FD}}_{\text{ASD}} = 0.089$~mm vs.\
+04_results.tex,82,Cohort Characteristics and Quality Control,0.076,0.076,"$\bar{\text{FD}}_{\text{TD}} = 0.076$~mm; Welch $t = 4.49$,"
+04_results.tex,82,Cohort Characteristics and Quality Control,4.49,4.49,"D}}_{\text{TD}} = 0.076$~mm; Welch $t = 4.49$,"
+04_results.tex,83,Cohort Characteristics and Quality Control,8 \times 10^{-6},8e-06,"$p = 8 \times 10^{-6}$), confirming that head motion is a gen"
+04_results.tex,86,Cohort Characteristics and Quality Control,73,73.0,"(CMU, UCLA\_2) to 73 (NYU), with a median of 15; two sites h"
+04_results.tex,86,Cohort Characteristics and Quality Control,15,15.0,"UCLA\_2) to 73 (NYU), with a median of 15; two sites have"
+04_results.tex,87,Cohort Characteristics and Quality Control,10,10.0,per-group $n < 10$.
+04_results.tex,93,Cohort Characteristics and Quality Control,19900,19900.0,onnectivity matrix $f_s \in \mathbb{R}^{19900}$
+04_results.tex,94,Cohort Characteristics and Quality Control,0.724,0.724,attained pooled AUC $= 0.724$ (mean-fold AUC $= 0.710$). A gated-edg
+04_results.tex,94,Cohort Characteristics and Quality Control,0.710,0.71,pooled AUC $= 0.724$ (mean-fold AUC $= 0.710$). A gated-edge
+04_results.tex,95,Cohort Characteristics and Quality Control,0.64,0.64,on the same folds attained AUC $\approx 0.64$; this
+04_results.tex,107,Network-pair contrast,19,19.0,"For each of the 19{,}900 edges in the CC200 atlas, we comp"
+04_results.tex,107,Network-pair contrast,900,900.0,"For each of the 19{,}900 edges in the CC200 atlas, we computed t"
+04_results.tex,107,Network-pair contrast,200,200.0,"For each of the 19{,}900 edges in the CC200 atlas, we computed the"
+04_results.tex,109,Network-pair contrast,20,20.0,$w_k = 1/\sqrt{K}$) over the $K = 20$ sites. Each edge was then
+04_results.tex,112,Network-pair contrast,36,36.0,to obtain $T_{uv}$ over the 36 unique pairs ($8 \times 8$ symmetric
+04_results.tex,120,Network-pair contrast,200,200.0,\caption{CC200 regions of interest coloured by Yeo sys
+04_results.tex,121,Network-pair contrast,200,200.0,CC200 ROI assigned to one of eight systems (Y
+04_results.tex,124,Network-pair contrast,36,36.0,the 36 network pairs over which the contrast $
+04_results.tex,131,Permutation test and FDR control,5000,5000.0,With $P = 5000$ global label permutations and Benjamin
+04_results.tex,132,Permutation test and FDR control,0.05,0.05,"control at $\alpha = 0.05$ over the 36 pairs  ,"
+04_results.tex,132,Permutation test and FDR control,36,36.0,"control at $\alpha = 0.05$ over the 36 pairs  ,"
+04_results.tex,150,Permutation test and FDR control,2\times10^{-4},0.0002,$p$-value (floor $2\times10^{-4}$ at $P=5000$); $q$: BH-corrected
+04_results.tex,150,Permutation test and FDR control,5000,5000.0,$p$-value (floor $2\times10^{-4}$ at $P=5000$); $q$: BH-corrected
+04_results.tex,160,Permutation test and FDR control,-2.35,-2.35,& $-2.35$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,160,Permutation test and FDR control,0.001,0.001,& $-2.35$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,160,Permutation test and FDR control,0.001,0.001,& $-2.35$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,162,Permutation test and FDR control,+2.28,2.28,& $+2.28$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,162,Permutation test and FDR control,0.001,0.001,& $+2.28$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,162,Permutation test and FDR control,0.001,0.001,& $+2.28$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,164,Permutation test and FDR control,-1.74,-1.74,& $-1.74$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,164,Permutation test and FDR control,0.001,0.001,& $-1.74$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,164,Permutation test and FDR control,0.001,0.001,& $-1.74$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,166,Permutation test and FDR control,-1.29,-1.29,& $-1.29$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,166,Permutation test and FDR control,0.001,0.001,& $-1.29$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,166,Permutation test and FDR control,0.001,0.001,& $-1.29$ & $<$2e$-$4 & $<$0.001 & $<$0.001 \\
+04_results.tex,168,Permutation test and FDR control,-1.06,-1.06,& $-1.06$ & 0.005 & 0.022 & 0.026 \\
+04_results.tex,168,Permutation test and FDR control,0.005,0.005,& $-1.06$ & 0.005 & 0.022 & 0.026 \\
+04_results.tex,168,Permutation test and FDR control,0.022,0.022,& $-1.06$ & 0.005 & 0.022 & 0.026 \\
+04_results.tex,168,Permutation test and FDR control,0.026,0.026,& $-1.06$ & 0.005 & 0.022 & 0.026 \\
+04_results.tex,170,Permutation test and FDR control,-0.88,-0.88,& $-0.88$ & $4\times10^{-4}$ & 0.003 & 0.003 \\
+04_results.tex,170,Permutation test and FDR control,4\times10^{-4},0.0004,& $-0.88$ & $4\times10^{-4}$ & 0.003 & 0.003 \\
+04_results.tex,170,Permutation test and FDR control,0.003,0.003,& $-0.88$ & $4\times10^{-4}$ & 0.003 & 0.003 \\
+04_results.tex,170,Permutation test and FDR control,0.003,0.003,& $-0.88$ & $4\times10^{-4}$ & 0.003 & 0.003 \\
+04_results.tex,172,Permutation test and FDR control,-0.72,-0.72,& $-0.72$ & 0.005 & 0.022 & 0.014 \\
+04_results.tex,172,Permutation test and FDR control,0.005,0.005,& $-0.72$ & 0.005 & 0.022 & 0.014 \\
+04_results.tex,172,Permutation test and FDR control,0.022,0.022,& $-0.72$ & 0.005 & 0.022 & 0.014 \\
+04_results.tex,172,Permutation test and FDR control,0.014,0.014,& $-0.72$ & 0.005 & 0.022 & 0.014 \\
+04_results.tex,183,Permutation test and FDR control,+2.28,2.28,somatomotor systems ($Z = +2.28$). Figure~  displays
+04_results.tex,192,Permutation test and FDR control,0.05,0.05,"$q < 0.05$, $0.01$, and $0.001$, respectively, ro"
+04_results.tex,192,Permutation test and FDR control,0.01,0.01,"$q < 0.05$, $0.01$, and $0.001$, respectively, robust to"
+04_results.tex,192,Permutation test and FDR control,0.001,0.001,"$q < 0.05$, $0.01$, and $0.001$, respectively, robust to"
+04_results.tex,202,The motion-sensitive Salience--Default-Mode pair,+0.78,0.78,"al pair, Salience -- Default-Mode ($Z = +0.78$,"
+04_results.tex,203,The motion-sensitive Salience--Default-Mode pair,0.022,0.022,"$q = 0.022$), reached significance under both the"
+04_results.tex,205,The motion-sensitive Salience--Default-Mode pair,0.05,0.05,-level FD regression ($q_{\text{mot}} > 0.05$). This pair is
+04_results.tex,220,The motion-sensitive Salience--Default-Mode pair,0.05,0.05,($*$/$**$/$***$: BH $q<0.05$/$0.01$/$0.001$) is shown after
+04_results.tex,220,The motion-sensitive Salience--Default-Mode pair,0.01,0.01,($*$/$**$/$***$: BH $q<0.05$/$0.01$/$0.001$) is shown after
+04_results.tex,220,The motion-sensitive Salience--Default-Mode pair,0.001,0.001,($*$/$**$/$***$: BH $q<0.05$/$0.01$/$0.001$) is shown after
+04_results.tex,240,Sample-size-weighted Stouffer estimator,0.001,0.001,"$q_{\text{mot}} < 0.001$, and 10 of 36 pairs reach BH significa"
+04_results.tex,240,Sample-size-weighted Stouffer estimator,10,10.0,"$q_{\text{mot}} < 0.001$, and 10 of 36 pairs reach BH significance"
+04_results.tex,240,Sample-size-weighted Stouffer estimator,36,36.0,"$q_{\text{mot}} < 0.001$, and 10 of 36 pairs reach BH significance"
+04_results.tex,247,Small-site exclusion,10,10.0,oving the two sites with per-group $n < 10$ (CMU and UCLA\_2;
+04_results.tex,248,Small-site exclusion,859,859.0,"$N = 859$, 18 sites) and repeating the full anal"
+04_results.tex,248,Small-site exclusion,18,18.0,"$N = 859$, 18 sites) and repeating the full analysis"
+04_results.tex,249,Small-site exclusion,36,36.0,"seven robust pairs (8 of 36 significant, identical to the primary"
+04_results.tex,257,Subject-level motion,0.013,0.013,"($\Delta\bar{\text{FD}} = 0.013$~mm, $p = 8\times10^{-6}$), and"
+04_results.tex,257,Subject-level motion,8\times10^{-6},8e-06,"\Delta\bar{\text{FD}} = 0.013$~mm, $p = 8\times10^{-6}$), and"
+04_results.tex,273,Subject-level motion,884,884.0,$N = 884$ cohort.}
+04_results.tex,279,Subject-level motion,+0.012,0.012,atomotor -- Somatomotor              & $+0.012$ \\
+04_results.tex,280,Subject-level motion,+0.010,0.01,cortical/Cerebellar -- Somatomotor   & $+0.010$ \\
+04_results.tex,281,Subject-level motion,-0.031,-0.031,Cerebellar -- Subcortical/Cerebellar & $-0.031$ \\
+04_results.tex,282,Subject-level motion,-0.028,-0.028,Cerebellar -- Central-Executive      & $-0.028$ \\
+04_results.tex,283,Subject-level motion,-0.044,-0.044,ience -- Salience                    & $-0.044$ \\
+04_results.tex,284,Subject-level motion,-0.053,-0.053,ault-Mode -- Default-Mode            & $-0.053$ \\
+04_results.tex,285,Subject-level motion,-0.019,-0.019,ience -- Central-Executive           & $-0.019$ \\
+04_results.tex,295,Subject-level motion,884,884.0,for the seven robust pairs ($N = 884$); the shaded band marks
+04_results.tex,296,Subject-level motion,0.05,0.05,$|r| < 0.05$. The four strongest effects have $|r|
+04_results.tex,296,Subject-level motion,0.026,0.026,he four strongest effects have $|r| \le 0.026$; the
+04_results.tex,322,Reproducibility conditions,20,20.0,"procedure was repeated with 20 independent random seeds, producing"
+04_results.tex,323,Reproducibility conditions,20,20.0,20 ASD$-$TD gate contrast matrices of dime
+04_results.tex,329,Split-half seed stability,10,10.0,st matrix between the mean of the first 10 seeds and the
+04_results.tex,330,Split-half seed stability,10,10.0,mean of the second 10 seeds (split-half reliability). For the
+04_results.tex,331,Split-half seed stability,10,10.0,10/10 partition the split-half $r = 0.67$;
+04_results.tex,331,Split-half seed stability,10,10.0,10/10 partition the split-half $r = 0.67$; bo
+04_results.tex,331,Split-half seed stability,0.67,0.67,10/10 partition the split-half $r = 0.67$; bootstrapping over 2000
+04_results.tex,332,Split-half seed stability,0.69,0.69,eed-half partitions gives a median $r = 0.69$ with a
+04_results.tex,333,Split-half seed stability,95,95.0,"95\,\% confidence interval of $[-0.02,\, 0"
+04_results.tex,333,Split-half seed stability,-0.02,-0.02,"95\,\% confidence interval of $[-0.02,\, 0.92]$. The interval spans"
+04_results.tex,333,Split-half seed stability,0.92,0.92,"5\,\% confidence interval of $[-0.02,\, 0.92]$. The interval spans"
+04_results.tex,337,Split-half seed stability,1.00,1.0,split-half $r = 1.00$ by construction. Non-reproducibility u
+04_results.tex,347,Agreement with the linear contrast,36,36.0,Stouffer contrast $T_{uv}$ over all 36 network pairs. The Pearson
+04_results.tex,348,Agreement with the linear contrast,0.23,0.23,"correlation across pairs was $r = 0.23$, and sign concordance"
+04_results.tex,350,Agreement with the linear contrast,64,64.0,ASD$-$TD difference) was 64\% (23 of 36 pairs). Neither figure
+04_results.tex,350,Agreement with the linear contrast,23,23.0,ASD$-$TD difference) was 64\% (23 of 36 pairs). Neither figure
+04_results.tex,350,Agreement with the linear contrast,36,36.0,ASD$-$TD difference) was 64\% (23 of 36 pairs). Neither figure
+04_results.tex,351,Agreement with the linear contrast,0.23,0.23,reliable relationship: a Pearson $r$ of 0.23 over 36
+04_results.tex,351,Agreement with the linear contrast,36,36.0,elationship: a Pearson $r$ of 0.23 over 36
+04_results.tex,353,Agreement with the linear contrast,64,64.0,and 64\% sign concordance is only marginally a
+04_results.tex,353,Agreement with the linear contrast,50,50.0,oncordance is only marginally above the 50\% expected
+04_results.tex,359,Over-declaration of significance,24,24.0,"seed-averaged GNN gate contrast, 24 of 36 pairs reached significance"
+04_results.tex,359,Over-declaration of significance,36,36.0,"seed-averaged GNN gate contrast, 24 of 36 pairs reached significance"
+04_results.tex,363,Over-declaration of significance,0.67,0.67,hose own split-half reliability is $r = 0.67$ cannot
+04_results.tex,364,Over-declaration of significance,24,24.0,"reliably localise 24 distinct network-level differences, and"
+04_results.tex,372,Failure to recover intra-DMN reduction,36,36.0,"Of the 36 pairs, the two methods agree on 5 signi"
+04_results.tex,373,Failure to recover intra-DMN reduction,19,19.0,fall within the linear robust set. The 19 pairs declared
+04_results.tex,376,Failure to recover intra-DMN reduction,-0.88,-0.88,"recover the within-DMN reduction} ($Z = -0.88$, $q_{\text{mot}} ="
+04_results.tex,377,Failure to recover intra-DMN reduction,0.003,0.003,"0.003$ in the linear analysis), which is amon"
+04_results.tex,394,Summary of GNN comparison,10,10.0,between disjoint seed halves (10 vs.\ 10 seeds).
+04_results.tex,394,Summary of GNN comparison,10,10.0,between disjoint seed halves (10 vs.\ 10 seeds).
+04_results.tex,396,Summary of GNN comparison,36,36.0,Stouffer contrast over 36 pairs.}
+04_results.tex,402,Summary of GNN comparison,20,20.0,ministic on CPU      & Yes       & Yes (20 seeds) \\
+04_results.tex,404,Summary of GNN comparison,1.00,1.0,lit-half stability $r_{\text{split}}$ & 1.00 (exact)
+04_results.tex,405,Summary of GNN comparison,0.69,0.69,"& 0.69 [95\,\% CI: $-0.02$, $0.92$] \\"
+04_results.tex,405,Summary of GNN comparison,95,95.0,"& 0.69 [95\,\% CI: $-0.02$, $0.92$] \\"
+04_results.tex,405,Summary of GNN comparison,-0.02,-0.02,"& 0.69 [95\,\% CI: $-0.02$, $0.92$] \\"
+04_results.tex,405,Summary of GNN comparison,0.92,0.92,"& 0.69 [95\,\% CI: $-0.02$, $0.92$] \\"
+04_results.tex,406,Summary of GNN comparison,1.00,1.0,reement with linear $r_{\text{lin}}$  & 1.00 & 0.23 \\
+04_results.tex,406,Summary of GNN comparison,0.23,0.23,with linear $r_{\text{lin}}$  & 1.00 & 0.23 \\
+04_results.tex,407,Summary of GNN comparison,64,64.0,Sign concordance          & ---       & 64\% (23/36) \\
+04_results.tex,407,Summary of GNN comparison,23,23.0,oncordance          & ---       & 64\% (23/36) \\
+04_results.tex,407,Summary of GNN comparison,36,36.0,ordance          & ---       & 64\% (23/36) \\
+04_results.tex,408,Summary of GNN comparison,24,24.0,significant      & 8 (7 after motion) & 24/36 \\
+04_results.tex,408,Summary of GNN comparison,36,36.0,nificant      & 8 (7 after motion) & 24/36 \\
+04_results.tex,419,Summary of GNN comparison,95,95.0,split-half $r$ with its bootstrap 95\% CI). Centre: network pairs
+04_results.tex,420,Summary of GNN comparison,24,24.0,"nificant (linear 8, 7 after motion; GNN 24 of 36)."
+04_results.tex,420,Summary of GNN comparison,36,36.0,"nt (linear 8, 7 after motion; GNN 24 of 36)."
+05_discussion.tex,33,Neurobiological Interpretation of the Seven-Pair Signature,36,36.0,where all 36 pairs were tested jointly under FDR con
+05_discussion.tex,52,Neurobiological Interpretation of the Seven-Pair Signature,-2.35,-2.35,($Z = -2.35$) and within-subcortical/cerebellar hyp
+05_discussion.tex,53,Neurobiological Interpretation of the Seven-Pair Signature,-1.74,-1.74,"($Z = -1.74$), are consistent with longstanding rep"
+05_discussion.tex,60,Neurobiological Interpretation of the Seven-Pair Signature,+0.012,0.012,"($r = +0.012$ and $r = +0.010$, respectively; Table~"
+05_discussion.tex,60,Neurobiological Interpretation of the Seven-Pair Signature,+0.010,0.01,"($r = +0.012$ and $r = +0.010$, respectively; Table~ )."
+05_discussion.tex,65,Neurobiological Interpretation of the Seven-Pair Signature,-1.29,-1.29,($Z = -1.29$) extends this picture to cortico-subco
+05_discussion.tex,74,Neurobiological Interpretation of the Seven-Pair Signature,-1.06,-1.06,Within-salience hypoconnectivity ($Z = -1.06$) and
+05_discussion.tex,75,Neurobiological Interpretation of the Seven-Pair Signature,-0.72,-0.72,entral-executive hypoconnectivity ($Z = -0.72$)
+05_discussion.tex,89,Neurobiological Interpretation of the Seven-Pair Signature,-0.88,-0.88,"Within-DMN hypoconnectivity ($Z = -0.88$, $q_{\text{mot}} = 0.003$)"
+05_discussion.tex,89,Neurobiological Interpretation of the Seven-Pair Signature,0.003,0.003,"ctivity ($Z = -0.88$, $q_{\text{mot}} = 0.003$)"
+05_discussion.tex,92,Neurobiological Interpretation of the Seven-Pair Signature,0.001,0.001,estimator ($q < 0.001$). This result converges with a large
+05_discussion.tex,97,Neurobiological Interpretation of the Seven-Pair Signature,-0.88,-0.88,($Z = -0.88$) is the smallest of the seven robust p
+05_discussion.tex,109,Neurobiological Interpretation of the Seven-Pair Signature,+2.28,2.28,"somatomotor ($Z = +2.28$, the second-largest effect overall ---"
+05_discussion.tex,110,Neurobiological Interpretation of the Seven-Pair Signature,-2.35,-2.35,thin-somatomotor hypoconnectivity ($Z = -2.35$).
+05_discussion.tex,156,Reassessing DMN-Centric Claims in the ABIDE Literature,200,200.0,"networks in the CC200 + Yeo parcellation, contributing"
+05_discussion.tex,160,Reassessing DMN-Centric Claims in the ABIDE Literature,36,36.0,pair and testing all 36 pairs jointly under FDR control ---
+05_discussion.tex,192,Methodological Implications: Linear vs.\ GNN Interpretation,0.724,0.724,d our own LOSO results (L2 logistic AUC 0.724 vs.\ GNN AUC $\approx 0.64$)
+05_discussion.tex,192,Methodological Implications: Linear vs.\ GNN Interpretation,0.64,0.64,ogistic AUC 0.724 vs.\ GNN AUC $\approx 0.64$)
+05_discussion.tex,202,Methodological Implications: Linear vs.\ GNN Interpretation,95,95.0,"st is only unreliably stable (bootstrap 95\,\% CI"
+05_discussion.tex,203,Methodological Implications: Linear vs.\ GNN Interpretation,-0.02,-0.02,"on split-half $r$: $[-0.02,\, 0.92]$, spanning near-zero to high"
+05_discussion.tex,203,Methodological Implications: Linear vs.\ GNN Interpretation,0.92,0.92,"on split-half $r$: $[-0.02,\, 0.92]$, spanning near-zero to high"
+05_discussion.tex,204,Methodological Implications: Linear vs.\ GNN Interpretation,0.23,0.23,"s weakly with the linear analysis ($r = 0.23$,"
+05_discussion.tex,205,Methodological Implications: Linear vs.\ GNN Interpretation,64,64.0,"64\,\% sign concordance), over-declares si"
+05_discussion.tex,205,Methodological Implications: Linear vs.\ GNN Interpretation,24,24.0,"ncordance), over-declares significance (24 of 36 pairs),"
+05_discussion.tex,205,Methodological Implications: Linear vs.\ GNN Interpretation,36,36.0,"nce), over-declares significance (24 of 36 pairs),"
+05_discussion.tex,244,Limitations,-2.35,-2.35,g Stouffer $Z$ values are small (range $-2.35$ to
+05_discussion.tex,245,Limitations,+2.28,2.28,"$+2.28$, with most below $|Z| = 1.5$), and the"
+05_discussion.tex,245,Limitations,1.5,1.5,"$+2.28$, with most below $|Z| = 1.5$), and the classification"
+05_discussion.tex,246,Limitations,0.72,0.72,ceiling (AUC $\approx 0.72$) reflects weak individual
+05_discussion.tex,274,Limitations,200,200.0,All results are reported for the CC200 atlas and the C-PAC
+05_discussion.tex,280,Limitations,"400,",400.0,"generalises across atlases (e.g., CC400, Schaefer-200) or"
+05_discussion.tex,280,Limitations,-200,-200.0,"es across atlases (e.g., CC400, Schaefer-200) or"
+05_discussion.tex,310,Directions for Future Research,400,400.0,"stimation, and across a second atlas (CC400 or"
+05_discussion.tex,311,Directions for Future Research,-200,-200.0,Schaefer-200) and preprocessing variant (no global s
+06_conclusion.tex,17,,884,884.0,"884 participants across 20 sites, we identi"
+06_conclusion.tex,17,,20,20.0,"884 participants across 20 sites, we identify seven network pairs"
+06_conclusion.tex,36,,20,20.0,conducted across 20 CPU seeds to enforce deterministic exec
+06_conclusion.tex,39,,0.67,0.67,"(split-half $r = 0.67$), agrees weakly with the linear contra"
+06_conclusion.tex,40,,0.23,0.23,"($r = 0.23$), over-declares significance (24 of 36"
+06_conclusion.tex,40,,24,24.0,"r = 0.23$), over-declares significance (24 of 36 network"
+06_conclusion.tex,40,,36,36.0,"23$), over-declares significance (24 of 36 network"
+abstract.tex,8,,0.72,0.72,(AUC $\approx 0.72$--$0.74$) and a regularised linear mode
+abstract.tex,8,,0.74,0.74,(AUC $\approx 0.72$--$0.74$) and a regularised linear model matche
+abstract.tex,19,,884,884.0,"On 884 participants (408 ASD, 476 typically-de"
+abstract.tex,19,,408,408.0,"On 884 participants (408 ASD, 476 typically-developing controls;"
+abstract.tex,19,,476,476.0,"On 884 participants (408 ASD, 476 typically-developing controls;"
+abstract.tex,20,,20,20.0,"20 sites; CC200 atlas), we computed a netw"
+abstract.tex,20,,200,200.0,"20 sites; CC200 atlas), we computed a network-by-networ"
+abstract.tex,22,,36,36.0,tested all 36 Yeo-network pairs with 5000 label permu
+abstract.tex,22,,5000,5000.0,tested all 36 Yeo-network pairs with 5000 label permutations under
+abstract.tex,26,,20,20.0,across 20 CPU seeds to enforce deterministic exec
+abstract.tex,37,,+0.012,0.012,"head motion ($r = +0.012$, $+0.010$). GNN gate interpretation wa"
+abstract.tex,37,,+0.010,0.01,"head motion ($r = +0.012$, $+0.010$). GNN gate interpretation was"
+abstract.tex,38,,95,95.0,"unreliably stable (bootstrap 95\,\% CI on split-half seed correlation:"
+abstract.tex,39,,-0.02,-0.02,"$[-0.02,\, 0.92]$), agreed weakly with the line"
+abstract.tex,39,,0.92,0.92,"$[-0.02,\, 0.92]$), agreed weakly with the linear contr"
+abstract.tex,40,,0.23,0.23,"($r = 0.23$, 64\,\% sign concordance), over-declar"
+abstract.tex,40,,64,64.0,"($r = 0.23$, 64\,\% sign concordance), over-declared si"
+abstract.tex,41,,24,24.0,"(24 of 36 pairs), and failed to recover the"
+abstract.tex,41,,36,36.0,"(24 of 36 pairs), and failed to recover the most"

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "Table 1",
+    "type": "table",
+    "artifact": "chapters/04_results.tex :: tab:cohort",
+    "generator": "NENHUM (hardcoded no .tex)",
+    "data_source": "hand-typed; deveria vir de cohort_audit.py",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": null,
+    "artifact_mtime": null,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "sem script gerador (a)",
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Table 2",
+    "type": "table",
+    "artifact": "chapters/04_results.tex :: tab:primary",
+    "generator": "NENHUM (hardcoded no .tex)",
+    "data_source": "dmn_linear_confirm_cc200_filt_global.json (transcrito \u00e0 m\u00e3o)",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": null,
+    "artifact_mtime": null,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "sem script gerador (a)",
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Table 3",
+    "type": "table",
+    "artifact": "chapters/04_results.tex :: tab:motion",
+    "generator": "NENHUM (hardcoded no .tex)",
+    "data_source": "correla\u00e7\u00f5es FD (transcritas \u00e0 m\u00e3o; divergem da fig_C e do recompute)",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": null,
+    "artifact_mtime": null,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "sem script gerador (a)",
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Table 4",
+    "type": "table",
+    "artifact": "chapters/04_results.tex :: tab:gnn_summary",
+    "generator": "NENHUM (hardcoded no .tex)",
+    "data_source": "confirm_structure_cc200_filt_global.json (transcrito \u00e0 m\u00e3o)",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": null,
+    "artifact_mtime": null,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "sem script gerador (a)",
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Fig 1",
+    "type": "figure",
+    "artifact": "secoes/fig_E_pipeline.pdf",
+    "generator": "sigma/figures/make_monograph_figs.py",
+    "data_source": "diagrama (sem dados)",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": 1783464326.9805608,
+    "artifact_mtime": 1783465022.7799366,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Fig 2",
+    "type": "figure",
+    "artifact": "figuras/fig_A_cohort_per_site.pdf",
+    "generator": "sigma/figures/make_monograph_figs.py",
+    "data_source": "valores por site HARDCODED no script (n\u00e3o l\u00ea o loader)",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": 1783464326.9805608,
+    "artifact_mtime": 1783465021.6749184,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Fig 3",
+    "type": "figure",
+    "artifact": "figuras/fig_brain_systems.png",
+    "generator": "sigma/figures/plot_brain_systems.py",
+    "data_source": "atlas Yeo (build_yeo_for_atlas)",
+    "uses_canonical_loader": true,
+    "hardcoded": false,
+    "generator_mtime": 1783434737.5373669,
+    "artifact_mtime": null,
+    "artifact_older_than_generator": false,
+    "risk": "ok",
+    "risk_reasons": []
+  },
+  {
+    "id": "Fig 4",
+    "type": "figure",
+    "artifact": "figuras/fig_network_contrast_asd.png",
+    "generator": "sigma/figures/plot_linear_matrix.py",
+    "data_source": "dmn_linear_confirm_*.json (lido do artefato)",
+    "uses_canonical_loader": true,
+    "hardcoded": false,
+    "generator_mtime": 1783434737.5373356,
+    "artifact_mtime": 1783465023.245944,
+    "artifact_older_than_generator": false,
+    "risk": "ok",
+    "risk_reasons": []
+  },
+  {
+    "id": "Fig 5",
+    "type": "figure",
+    "artifact": "figuras/fig_B_seven_pair_effects.pdf",
+    "generator": "sigma/figures/make_monograph_figs.py",
+    "data_source": "7 valores Z HARDCODED no script",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": 1783464326.9805608,
+    "artifact_mtime": 1783465021.9099224,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Fig 6",
+    "type": "figure",
+    "artifact": "figuras/fig_C_fd_correlations.pdf",
+    "generator": "sigma/figures/make_monograph_figs.py",
+    "data_source": "7 correla\u00e7\u00f5es FD HARDCODED no script (corretas, batem o recompute)",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": 1783464326.9805608,
+    "artifact_mtime": 1783465022.1579263,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Fig 7",
+    "type": "figure",
+    "artifact": "figuras/fig_D_linear_vs_gnn.pdf",
+    "generator": "sigma/figures/make_monograph_figs.py",
+    "data_source": "m\u00e9tricas GNN-vs-linear HARDCODED no script",
+    "uses_canonical_loader": false,
+    "hardcoded": true,
+    "generator_mtime": 1783464326.9805608,
+    "artifact_mtime": 1783465022.494932,
+    "artifact_older_than_generator": false,
+    "risk": "ALTO",
+    "risk_reasons": [
+      "n\u00e3o usa loader can\u00f4nico / hardcoded (b)"
+    ]
+  },
+  {
+    "id": "Fig 8",
+    "type": "figure",
+    "artifact": "figuras/fig_45_sevenpair.pdf",
+    "generator": "sigma/experiments/run_sevenpair_v2.py",
+    "data_source": "results_v2.json (lido do artefato)",
+    "uses_canonical_loader": true,
+    "hardcoded": false,
+    "generator_mtime": 1785113029.891248,
+    "artifact_mtime": 1785117803.99901,
+    "artifact_older_than_generator": false,
+    "risk": "ok",
+    "risk_reasons": []
+  },
+  {
+    "id": "Fig 9",
+    "type": "figure",
+    "artifact": "figuras/fig_brain_connectome.png",
+    "generator": "sigma/figures/plot_brain_connectome.py",
+    "data_source": "dmn_linear_confirm_*.json",
+    "uses_canonical_loader": true,
+    "hardcoded": false,
+    "generator_mtime": 1783434737.5373523,
+    "artifact_mtime": null,
+    "artifact_older_than_generator": false,
+    "risk": "ok",
+    "risk_reasons": []
+  }
+]

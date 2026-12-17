@@ -1,0 +1,265 @@
+{
+  "results": {
+    "fd_only": {
+      "mean_fold": 0.566410904318265,
+      "pooled": 0.5730968858131488,
+      "acc": 0.5656108597285068
+    },
+    "all": {
+      "mean_fold": 0.7103671511010012,
+      "pooled": 0.723883671115505,
+      "acc": 0.666289592760181
+    },
+    "top2000": {
+      "mean_fold": 0.6672207558042922,
+      "pooled": 0.6964079749546876,
+      "acc": 0.6402714932126696
+    },
+    "top1000": {
+      "mean_fold": 0.6718592844826228,
+      "pooled": 0.7005684626791893,
+      "acc": 0.6527149321266968
+    },
+    "top500": {
+      "mean_fold": 0.6431690365257079,
+      "pooled": 0.6709558823529411,
+      "acc": 0.6334841628959276
+    },
+    "top200": {
+      "mean_fold": 0.6641472909577228,
+      "pooled": 0.674472730268578,
+      "acc": 0.6233031674208145
+    },
+    "all+motionrm": {
+      "mean_fold": 0.7013450575747646,
+      "pooled": 0.7115103394298896,
+      "acc": 0.6583710407239819
+    },
+    "top2000+motionrm": {
+      "mean_fold": 0.6697526682038223,
+      "pooled": 0.6788031389026199,
+      "acc": 0.6425339366515838
+    },
+    "top1000+motionrm": {
+      "mean_fold": 0.6643543577893098,
+      "pooled": 0.6771013552479814,
+      "acc": 0.6266968325791855
+    },
+    "top500+motionrm": {
+      "mean_fold": 0.6196350294144596,
+      "pooled": 0.6461319822046465,
+      "acc": 0.6131221719457014
+    },
+    "top200+motionrm": {
+      "mean_fold": 0.6368950346316957,
+      "pooled": 0.6518320563519526,
+      "acc": 0.5984162895927602
+    }
+  },
+  "stable_net_pairs": [
+    [
+      "Subcort/Cereb",
+      "VentralAttn(Sal)",
+      4.83,
+      8
+    ],
+    [
+      "Subcort/Cereb",
+      "Default(DMN)",
+      4.78,
+      47
+    ],
+    [
+      "Somatomotor",
+      "Somatomotor",
+      4.7,
+      38
+    ],
+    [
+      "Subcort/Cereb",
+      "Visual",
+      4.69,
+      9
+    ],
+    [
+      "Default(DMN)",
+      "Default(DMN)",
+      4.68,
+      65
+    ],
+    [
+      "Limbic",
+      "Control(CEN)",
+      4.64,
+      3
+    ],
+    [
+      "Subcort/Cereb",
+      "Limbic",
+      4.52,
+      7
+    ],
+    [
+      "Visual",
+      "Control(CEN)",
+      4.48,
+      7
+    ],
+    [
+      "Visual",
+      "VentralAttn(Sal)",
+      4.45,
+      7
+    ],
+    [
+      "Visual",
+      "Somatomotor",
+      4.42,
+      29
+    ],
+    [
+      "Subcort/Cereb",
+      "Somatomotor",
+      4.4,
+      54
+    ],
+    [
+      "Visual",
+      "Default(DMN)",
+      4.4,
+      39
+    ],
+    [
+      "Somatomotor",
+      "VentralAttn(Sal)",
+      4.37,
+      6
+    ],
+    [
+      "Subcort/Cereb",
+      "Control(CEN)",
+      4.35,
+      17
+    ],
+    [
+      "Control(CEN)",
+      "Default(DMN)",
+      4.35,
+      16
+    ],
+    [
+      "Visual",
+      "Limbic",
+      4.33,
+      9
+    ],
+    [
+      "DorsalAttn",
+      "VentralAttn(Sal)",
+      4.32,
+      8
+    ],
+    [
+      "DorsalAttn",
+      "DorsalAttn",
+      4.31,
+      2
+    ],
+    [
+      "VentralAttn(Sal)",
+      "Default(DMN)",
+      4.31,
+      23
+    ],
+    [
+      "Subcort/Cereb",
+      "Subcort/Cereb",
+      4.25,
+      7
+    ],
+    [
+      "Visual",
+      "DorsalAttn",
+      4.24,
+      9
+    ],
+    [
+      "Limbic",
+      "Limbic",
+      4.24,
+      3
+    ],
+    [
+      "Subcort/Cereb",
+      "DorsalAttn",
+      4.23,
+      2
+    ],
+    [
+      "DorsalAttn",
+      "Default(DMN)",
+      4.23,
+      12
+    ],
+    [
+      "DorsalAttn",
+      "Control(CEN)",
+      4.21,
+      5
+    ],
+    [
+      "Visual",
+      "Visual",
+      4.2,
+      11
+    ],
+    [
+      "Limbic",
+      "Default(DMN)",
+      4.2,
+      16
+    ],
+    [
+      "VentralAttn(Sal)",
+      "Control(CEN)",
+      4.19,
+      13
+    ],
+    [
+      "Somatomotor",
+      "Default(DMN)",
+      4.17,
+      18
+    ],
+    [
+      "Somatomotor",
+      "Control(CEN)",
+      4.12,
+      1
+    ],
+    [
+      "VentralAttn(Sal)",
+      "VentralAttn(Sal)",
+      4.12,
+      2
+    ],
+    [
+      "VentralAttn(Sal)",
+      "Limbic",
+      4.04,
+      2
+    ],
+    [
+      "Control(CEN)",
+      "Control(CEN)",
+      3.95,
+      1
+    ],
+    [
+      "Somatomotor",
+      "DorsalAttn",
+      3.93,
+      4
+    ]
+  ]
+}

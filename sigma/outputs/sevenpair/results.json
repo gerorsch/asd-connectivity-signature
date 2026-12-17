@@ -1,0 +1,1057 @@
+{
+  "atlas": "cc200",
+  "strategy": "filt_global",
+  "C_fixed": 0.01,
+  "k": 7,
+  "N": 884,
+  "canonical7": {
+    "indices": [
+      0,
+      2,
+      6,
+      15,
+      26,
+      28,
+      35
+    ],
+    "names": [
+      "Subcort/Cereb|Subcort/Cereb",
+      "Subcort/Cereb|Somatomotor",
+      "Subcort/Cereb|Control(CEN)",
+      "Somatomotor|Somatomotor",
+      "VentralAttn(Sal)|VentralAttn(Sal)",
+      "VentralAttn(Sal)|Control(CEN)",
+      "Default(DMN)|Default(DMN)"
+    ],
+    "z_baseline": [
+      -1.741,
+      2.28,
+      -1.291,
+      -2.348,
+      -1.059,
+      -0.717,
+      -0.919
+    ],
+    "n": 7
+  },
+  "m0_gate": {
+    "target": 0.724,
+    "tol": 0.002,
+    "pooled": 0.724,
+    "passed": true
+  },
+  "models": {
+    "M0": {
+      "pooled": 0.724,
+      "mean_fold": 0.7087,
+      "std_fold": 0.1042,
+      "bal_acc": 0.6661,
+      "fold_auc": [
+        0.6754,
+        0.5,
+        0.6389,
+        0.6095,
+        0.7368,
+        0.5949,
+        0.7817,
+        0.6591,
+        0.6948,
+        0.7569,
+        0.6071,
+        0.6944,
+        0.6687,
+        0.6273,
+        0.6892,
+        0.8854,
+        0.7428,
+        0.9211,
+        0.8387,
+        0.8514
+      ],
+      "per_site": {
+        "CALTECH": {
+          "auc": 0.6754,
+          "n": 37,
+          "n_asd": 19
+        },
+        "CMU": {
+          "auc": 0.5,
+          "n": 5,
+          "n_asd": 3
+        },
+        "KKI": {
+          "auc": 0.6389,
+          "n": 39,
+          "n_asd": 12
+        },
+        "LEUVEN_1": {
+          "auc": 0.6095,
+          "n": 29,
+          "n_asd": 14
+        },
+        "LEUVEN_2": {
+          "auc": 0.7368,
+          "n": 32,
+          "n_asd": 13
+        },
+        "MAX_MUN": {
+          "auc": 0.5949,
+          "n": 42,
+          "n_asd": 18
+        },
+        "NYU": {
+          "auc": 0.7817,
+          "n": 171,
+          "n_asd": 73
+        },
+        "OHSU": {
+          "auc": 0.6591,
+          "n": 23,
+          "n_asd": 12
+        },
+        "OLIN": {
+          "auc": 0.6948,
+          "n": 25,
+          "n_asd": 14
+        },
+        "PITT": {
+          "auc": 0.7569,
+          "n": 45,
+          "n_asd": 22
+        },
+        "SBL": {
+          "auc": 0.6071,
+          "n": 26,
+          "n_asd": 14
+        },
+        "SDSU": {
+          "auc": 0.6944,
+          "n": 33,
+          "n_asd": 12
+        },
+        "STANFORD": {
+          "auc": 0.6687,
+          "n": 36,
+          "n_asd": 17
+        },
+        "TRINITY": {
+          "auc": 0.6273,
+          "n": 44,
+          "n_asd": 21
+        },
+        "UCLA_1": {
+          "auc": 0.6892,
+          "n": 55,
+          "n_asd": 28
+        },
+        "UCLA_2": {
+          "auc": 0.8854,
+          "n": 20,
+          "n_asd": 8
+        },
+        "UM_1": {
+          "auc": 0.7428,
+          "n": 82,
+          "n_asd": 36
+        },
+        "UM_2": {
+          "auc": 0.9211,
+          "n": 31,
+          "n_asd": 12
+        },
+        "USM": {
+          "auc": 0.8387,
+          "n": 61,
+          "n_asd": 38
+        },
+        "YALE": {
+          "auc": 0.8514,
+          "n": 48,
+          "n_asd": 22
+        }
+      },
+      "n_train": 839.8,
+      "n_test": 44.2
+    },
+    "M1": {
+      "pooled": 0.6294,
+      "mean_fold": 0.6289,
+      "std_fold": 0.0952,
+      "bal_acc": 0.5849,
+      "fold_auc": [
+        0.6345,
+        0.5,
+        0.5802,
+        0.5857,
+        0.7247,
+        0.5255,
+        0.6918,
+        0.4318,
+        0.5584,
+        0.7273,
+        0.7619,
+        0.7341,
+        0.5944,
+        0.5901,
+        0.7474,
+        0.5833,
+        0.6588,
+        0.6579,
+        0.7735,
+        0.5157
+      ],
+      "per_site": {
+        "CALTECH": {
+          "auc": 0.6345,
+          "n": 37,
+          "n_asd": 19
+        },
+        "CMU": {
+          "auc": 0.5,
+          "n": 5,
+          "n_asd": 3
+        },
+        "KKI": {
+          "auc": 0.5802,
+          "n": 39,
+          "n_asd": 12
+        },
+        "LEUVEN_1": {
+          "auc": 0.5857,
+          "n": 29,
+          "n_asd": 14
+        },
+        "LEUVEN_2": {
+          "auc": 0.7247,
+          "n": 32,
+          "n_asd": 13
+        },
+        "MAX_MUN": {
+          "auc": 0.5255,
+          "n": 42,
+          "n_asd": 18
+        },
+        "NYU": {
+          "auc": 0.6918,
+          "n": 171,
+          "n_asd": 73
+        },
+        "OHSU": {
+          "auc": 0.4318,
+          "n": 23,
+          "n_asd": 12
+        },
+        "OLIN": {
+          "auc": 0.5584,
+          "n": 25,
+          "n_asd": 14
+        },
+        "PITT": {
+          "auc": 0.7273,
+          "n": 45,
+          "n_asd": 22
+        },
+        "SBL": {
+          "auc": 0.7619,
+          "n": 26,
+          "n_asd": 14
+        },
+        "SDSU": {
+          "auc": 0.7341,
+          "n": 33,
+          "n_asd": 12
+        },
+        "STANFORD": {
+          "auc": 0.5944,
+          "n": 36,
+          "n_asd": 17
+        },
+        "TRINITY": {
+          "auc": 0.5901,
+          "n": 44,
+          "n_asd": 21
+        },
+        "UCLA_1": {
+          "auc": 0.7474,
+          "n": 55,
+          "n_asd": 28
+        },
+        "UCLA_2": {
+          "auc": 0.5833,
+          "n": 20,
+          "n_asd": 8
+        },
+        "UM_1": {
+          "auc": 0.6588,
+          "n": 82,
+          "n_asd": 36
+        },
+        "UM_2": {
+          "auc": 0.6579,
+          "n": 31,
+          "n_asd": 12
+        },
+        "USM": {
+          "auc": 0.7735,
+          "n": 61,
+          "n_asd": 38
+        },
+        "YALE": {
+          "auc": 0.5157,
+          "n": 48,
+          "n_asd": 22
+        }
+      },
+      "n_train": 839.8,
+      "n_test": 44.2
+    },
+    "M2": {
+      "pooled": 0.6457,
+      "mean_fold": 0.6491,
+      "std_fold": 0.0948,
+      "bal_acc": 0.6094,
+      "fold_auc": [
+        0.5263,
+        0.6667,
+        0.5864,
+        0.6667,
+        0.5992,
+        0.6042,
+        0.7462,
+        0.3939,
+        0.5974,
+        0.7391,
+        0.8036,
+        0.6944,
+        0.5913,
+        0.5714,
+        0.7024,
+        0.7917,
+        0.683,
+        0.6316,
+        0.7506,
+        0.6364
+      ],
+      "per_site": {
+        "CALTECH": {
+          "auc": 0.5263,
+          "n": 37,
+          "n_asd": 19
+        },
+        "CMU": {
+          "auc": 0.6667,
+          "n": 5,
+          "n_asd": 3
+        },
+        "KKI": {
+          "auc": 0.5864,
+          "n": 39,
+          "n_asd": 12
+        },
+        "LEUVEN_1": {
+          "auc": 0.6667,
+          "n": 29,
+          "n_asd": 14
+        },
+        "LEUVEN_2": {
+          "auc": 0.5992,
+          "n": 32,
+          "n_asd": 13
+        },
+        "MAX_MUN": {
+          "auc": 0.6042,
+          "n": 42,
+          "n_asd": 18
+        },
+        "NYU": {
+          "auc": 0.7462,
+          "n": 171,
+          "n_asd": 73
+        },
+        "OHSU": {
+          "auc": 0.3939,
+          "n": 23,
+          "n_asd": 12
+        },
+        "OLIN": {
+          "auc": 0.5974,
+          "n": 25,
+          "n_asd": 14
+        },
+        "PITT": {
+          "auc": 0.7391,
+          "n": 45,
+          "n_asd": 22
+        },
+        "SBL": {
+          "auc": 0.8036,
+          "n": 26,
+          "n_asd": 14
+        },
+        "SDSU": {
+          "auc": 0.6944,
+          "n": 33,
+          "n_asd": 12
+        },
+        "STANFORD": {
+          "auc": 0.5913,
+          "n": 36,
+          "n_asd": 17
+        },
+        "TRINITY": {
+          "auc": 0.5714,
+          "n": 44,
+          "n_asd": 21
+        },
+        "UCLA_1": {
+          "auc": 0.7024,
+          "n": 55,
+          "n_asd": 28
+        },
+        "UCLA_2": {
+          "auc": 0.7917,
+          "n": 20,
+          "n_asd": 8
+        },
+        "UM_1": {
+          "auc": 0.683,
+          "n": 82,
+          "n_asd": 36
+        },
+        "UM_2": {
+          "auc": 0.6316,
+          "n": 31,
+          "n_asd": 12
+        },
+        "USM": {
+          "auc": 0.7506,
+          "n": 61,
+          "n_asd": 38
+        },
+        "YALE": {
+          "auc": 0.6364,
+          "n": 48,
+          "n_asd": 22
+        }
+      },
+      "n_train": 839.8,
+      "n_test": 44.2
+    },
+    "M3": {
+      "pooled": 0.6014,
+      "mean_fold": 0.6093,
+      "std_fold": 0.0956,
+      "bal_acc": 0.5664,
+      "fold_auc": [
+        0.5468,
+        0.6667,
+        0.5432,
+        0.581,
+        0.6275,
+        0.5278,
+        0.6918,
+        0.3788,
+        0.5584,
+        0.6976,
+        0.7738,
+        0.6944,
+        0.5294,
+        0.5714,
+        0.664,
+        0.6146,
+        0.6588,
+        0.6096,
+        0.7757,
+        0.4755
+      ],
+      "per_site": {
+        "CALTECH": {
+          "auc": 0.5468,
+          "n": 37,
+          "n_asd": 19
+        },
+        "CMU": {
+          "auc": 0.6667,
+          "n": 5,
+          "n_asd": 3
+        },
+        "KKI": {
+          "auc": 0.5432,
+          "n": 39,
+          "n_asd": 12
+        },
+        "LEUVEN_1": {
+          "auc": 0.581,
+          "n": 29,
+          "n_asd": 14
+        },
+        "LEUVEN_2": {
+          "auc": 0.6275,
+          "n": 32,
+          "n_asd": 13
+        },
+        "MAX_MUN": {
+          "auc": 0.5278,
+          "n": 42,
+          "n_asd": 18
+        },
+        "NYU": {
+          "auc": 0.6918,
+          "n": 171,
+          "n_asd": 73
+        },
+        "OHSU": {
+          "auc": 0.3788,
+          "n": 23,
+          "n_asd": 12
+        },
+        "OLIN": {
+          "auc": 0.5584,
+          "n": 25,
+          "n_asd": 14
+        },
+        "PITT": {
+          "auc": 0.6976,
+          "n": 45,
+          "n_asd": 22
+        },
+        "SBL": {
+          "auc": 0.7738,
+          "n": 26,
+          "n_asd": 14
+        },
+        "SDSU": {
+          "auc": 0.6944,
+          "n": 33,
+          "n_asd": 12
+        },
+        "STANFORD": {
+          "auc": 0.5294,
+          "n": 36,
+          "n_asd": 17
+        },
+        "TRINITY": {
+          "auc": 0.5714,
+          "n": 44,
+          "n_asd": 21
+        },
+        "UCLA_1": {
+          "auc": 0.664,
+          "n": 55,
+          "n_asd": 28
+        },
+        "UCLA_2": {
+          "auc": 0.6146,
+          "n": 20,
+          "n_asd": 8
+        },
+        "UM_1": {
+          "auc": 0.6588,
+          "n": 82,
+          "n_asd": 36
+        },
+        "UM_2": {
+          "auc": 0.6096,
+          "n": 31,
+          "n_asd": 12
+        },
+        "USM": {
+          "auc": 0.7757,
+          "n": 61,
+          "n_asd": 38
+        },
+        "YALE": {
+          "auc": 0.4755,
+          "n": 48,
+          "n_asd": 22
+        }
+      },
+      "selections": [
+        {
+          "test_site": "CALTECH",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            30,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "Limbic|Limbic",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "CMU",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "KKI",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "LEUVEN_1",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "LEUVEN_2",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "MAX_MUN",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "NYU",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            28,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Control(CEN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 7
+        },
+        {
+          "test_site": "OHSU",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "OLIN",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            28,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Control(CEN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 7
+        },
+        {
+          "test_site": "PITT",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            25,
+            26,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "DorsalAttn|Default(DMN)",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "SBL",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "SDSU",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "STANFORD",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "TRINITY",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "UCLA_1",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            30,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "Limbic|Limbic",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "UCLA_2",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "UM_1",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            28,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Control(CEN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 7
+        },
+        {
+          "test_site": "UM_2",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            29,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "VentralAttn(Sal)|Default(DMN)",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "USM",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            30,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "Limbic|Limbic",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        },
+        {
+          "test_site": "YALE",
+          "selected_idx": [
+            0,
+            2,
+            6,
+            15,
+            26,
+            30,
+            35
+          ],
+          "selected_names": [
+            "Subcort/Cereb|Subcort/Cereb",
+            "Subcort/Cereb|Somatomotor",
+            "Subcort/Cereb|Control(CEN)",
+            "Somatomotor|Somatomotor",
+            "VentralAttn(Sal)|VentralAttn(Sal)",
+            "Limbic|Limbic",
+            "Default(DMN)|Default(DMN)"
+          ],
+          "n_overlap_canonical": 6
+        }
+      ],
+      "n_train": 839.8,
+      "n_test": 44.2
+    }
+  },
+  "random_null": {
+    "n_draws": 200,
+    "k": 7,
+    "seeds": "0..199",
+    "median": 0.574,
+    "p95": 0.6132,
+    "mean": 0.5687,
+    "max": 0.6354,
+    "p_emp_M1": 0.009950248756218905,
+    "p_emp_M3": 0.1791044776119403
+  },
+  "stats": {
+    "delong_M1_vs_M0": {
+      "auc_a": 0.6294,
+      "auc_b": 0.724,
+      "z": -4.6685,
+      "p": 3.034446250572158e-06
+    },
+    "delong_M3_vs_M0": {
+      "auc_a": 0.6014,
+      "auc_b": 0.724,
+      "z": -6.1459,
+      "p": 7.953431261798017e-10
+    },
+    "nadeau_bengio_M1_vs_M0": {
+      "mean_diff": -0.0799,
+      "t": -2.046,
+      "p": 0.05485461307028735,
+      "n_folds": 20
+    },
+    "nadeau_bengio_M3_vs_M0": {
+      "mean_diff": -0.0994,
+      "t": -2.2697,
+      "p": 0.03506064474228991,
+      "n_folds": 20
+    }
+  },
+  "m3_fold_overlap": {
+    "full_recovery_folds": 3,
+    "n_folds": 20,
+    "mean_overlap": 6.15
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "seed": 42,
+  "epochs": 80,
+  "probe_n": "all",
+  "cells": {
+    "A": {
+      "config": "A",
+      "omp_threads": "default",
+      "deterministic_algorithms": "on (warn-only, shipped)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.643 train(max)=0.822",
+          "[worker A] N=884 gates=(35183200,) gate_digest=ea2e6e1d8766fff3 contrast_digest=d82ed818f1f5dd35 (379s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.643 train(max)=0.822",
+          "[worker A] N=884 gates=(35183200,) gate_digest=ea2e6e1d8766fff3 contrast_digest=d82ed818f1f5dd35 (384s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 884,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "ea2e6e1d8766fff3f1c9bfddc4e3188e429342b7f435c138c56c2b0ac841db2a",
+      "gate_digest_run2": "ea2e6e1d8766fff3f1c9bfddc4e3188e429342b7f435c138c56c2b0ac841db2a",
+      "contrast_digest_run1": "d82ed818f1f5dd35f64c7a76760199b16eafbcd5100e039ff108b470bb274c2c",
+      "contrast_digest_run2": "d82ed818f1f5dd35f64c7a76760199b16eafbcd5100e039ff108b470bb274c2c"
+    },
+    "B": {
+      "config": "B",
+      "omp_threads": "default",
+      "deterministic_algorithms": "on (strict)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker B] N=884 gates=(35183200,) gate_digest=8c8cae67750168ce contrast_digest=be781765b6374c26 (1157s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker B] N=884 gates=(35183200,) gate_digest=8c8cae67750168ce contrast_digest=be781765b6374c26 (1159s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 884,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "8c8cae67750168ce7478f7a9cc6ed4403c6a2825656c6d6add5eae59728e63f9",
+      "gate_digest_run2": "8c8cae67750168ce7478f7a9cc6ed4403c6a2825656c6d6add5eae59728e63f9",
+      "contrast_digest_run1": "be781765b6374c26b7565d5f89fe5ac6fd61ffc054e2e42277c7eb106016c749",
+      "contrast_digest_run2": "be781765b6374c26b7565d5f89fe5ac6fd61ffc054e2e42277c7eb106016c749"
+    },
+    "C": {
+      "config": "C",
+      "omp_threads": "1",
+      "deterministic_algorithms": "on (warn-only, shipped)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker C] N=884 gates=(35183200,) gate_digest=8c8cae67750168ce contrast_digest=be781765b6374c26 (1155s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker C] N=884 gates=(35183200,) gate_digest=8c8cae67750168ce contrast_digest=be781765b6374c26 (1169s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 884,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "8c8cae67750168ce7478f7a9cc6ed4403c6a2825656c6d6add5eae59728e63f9",
+      "gate_digest_run2": "8c8cae67750168ce7478f7a9cc6ed4403c6a2825656c6d6add5eae59728e63f9",
+      "contrast_digest_run1": "be781765b6374c26b7565d5f89fe5ac6fd61ffc054e2e42277c7eb106016c749",
+      "contrast_digest_run2": "be781765b6374c26b7565d5f89fe5ac6fd61ffc054e2e42277c7eb106016c749"
+    },
+    "D": {
+      "config": "D",
+      "omp_threads": "1",
+      "deterministic_algorithms": "on (strict)",
+      "run1": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker D] N=884 gates=(35183200,) gate_digest=8c8cae67750168ce contrast_digest=be781765b6374c26 (1172s)"
+        ],
+        "stderr_tail": []
+      },
+      "run2": {
+        "returncode": 0,
+        "stdout": [
+          "[train] V2 gated early-stop \u00b7 best_val=0.669 train(max)=0.839",
+          "[worker D] N=884 gates=(35183200,) gate_digest=8c8cae67750168ce contrast_digest=be781765b6374c26 (1169s)"
+        ],
+        "stderr_tail": []
+      },
+      "status": "ok",
+      "n_subjects": 884,
+      "bitwise_identical_gates": true,
+      "bitwise_identical_contrast": true,
+      "max_abs_diff_gates": 0.0,
+      "max_abs_diff_contrast": 0.0,
+      "gate_digest_run1": "8c8cae67750168ce7478f7a9cc6ed4403c6a2825656c6d6add5eae59728e63f9",
+      "gate_digest_run2": "8c8cae67750168ce7478f7a9cc6ed4403c6a2825656c6d6add5eae59728e63f9",
+      "contrast_digest_run1": "be781765b6374c26b7565d5f89fe5ac6fd61ffc054e2e42277c7eb106016c749",
+      "contrast_digest_run2": "be781765b6374c26b7565d5f89fe5ac6fd61ffc054e2e42277c7eb106016c749"
+    }
+  },
+  "strict_mode_no_exception": true,
+  "reproducibility_claim": "bitwise on CPU with fixed thread count (OMP_NUM_THREADS=1 + torch.set_num_threads(1)); configs C/D verify the thread-pinned claim, config A shows intra-machine reproducibility at default threads",
+  "cudnn_note": "cudnn.deterministic has no effect on CPU; it belongs only to CUDA claims"
+}

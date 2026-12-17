@@ -1,0 +1,7 @@
+           site_auc  loso_dx_auc
+family                          
+AMPLITUDE    0.9858       0.5863
+FORMA        0.9734       0.5782
+FC           0.9646       0.7384
+
+STOP: nenhuma família invariante+diagnóstica (FC dx=0.738, site=0.965)

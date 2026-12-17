@@ -1,0 +1,30 @@
+{
+  "model": "braingnn_dyn",
+  "atlas": "cc200",
+  "strategy": "filt_global",
+  "W": 20,
+  "frac": 0.25,
+  "k": 50,
+  "learn_edges": false,
+  "reg": {
+    "dim": 32,
+    "dropout": 0.5,
+    "weight_decay": 0.005,
+    "edge_dropout": 0.0,
+    "input_dropout": 0.0
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "pooled_auc": 0.6345979568297908,
+      "mean_fold_auc": 0.636443125516937,
+      "acc": 0.6097285067873304
+    }
+  ],
+  "mean_fold_auc_mean": 0.636443125516937,
+  "mean_fold_auc_std": 0.0,
+  "pooled_auc_mean": 0.6345979568297908,
+  "pooled_auc_std": 0.0,
+  "acc_mean": 0.6097285067873304,
+  "acc_std": 0.0
+}
